@@ -1,347 +1,218 @@
-/*
-==========================================================
-PROFESSIONAL ONTOLOGY REGISTRY (POR)
-Registry Design Language (RDL)
-Version: 1.0
-==========================================================
-*/
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+:root {
+  --bg: #ffffff;
+  --surface: #f8fafc;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #0f172a;
+  --accent-hover: #334155;
+  --badge-bg: #eef2ff;
+  --badge-text: #1e40af;
 }
 
-html{
-    font-size:16px;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-body{
-
-    background:#ffffff;
-
-    color:#111111;
-
-    font-family:Arial,Helvetica,sans-serif;
-
-    font-size:14px;
-
-    line-height:1.45;
-
-    padding:50px;
-
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
 }
 
-
-/*==========================================================
-LAYOUT
-==========================================================*/
-
-.registry-container{
-
-    max-width:1200px;
-
-    margin:auto;
-
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 24px;
 }
 
-
-/*==========================================================
-HEADER
-==========================================================*/
-
-.registry-header{
-
-    border-top:3px solid #222;
-
-    border-bottom:1px solid #999;
-
-    padding:18px 0 22px;
-
-    margin-bottom:35px;
-
+/* Header */
+header {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
 }
 
-.registry-metadata{
-
-    font-family:Consolas,monospace;
-
-    font-size:12px;
-
-    color:#666;
-
-    line-height:1.5;
-
-    letter-spacing:.6px;
-
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
-.registry-title{
-
-    margin-top:14px;
-
-    margin-bottom:4px;
-
-    font-size:52px;
-
-    font-weight:bold;
-
-    letter-spacing:2px;
-
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: -0.02em;
 }
 
-.registry-subtitle{
-
-    color:#666;
-
-    font-size:13px;
-
-    letter-spacing:2px;
-
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  margin-left: 24px;
+  font-weight: 500;
 }
 
-
-/*==========================================================
-OBJECT POSITION
-==========================================================*/
-
-.registry-tree{
-
-    border:1px solid #cfcfcf;
-
-    background:#fafafa;
-
-    padding:18px;
-
-    margin-bottom:40px;
-
-    font-family:Consolas,monospace;
-
-    font-size:13px;
-
-    line-height:1.7;
-
+nav a:hover, nav a.active {
+  color: var(--text);
 }
 
-
-/*==========================================================
-GRID
-==========================================================*/
-
-.registry-grid{
-
-    display:grid;
-
-    grid-template-columns:repeat(3,1fr);
-
-    gap:18px;
-
-    margin-bottom:45px;
-
+/* Main Sections */
+section {
+  padding: 48px 0;
+  border-bottom: 1px solid var(--border);
 }
 
-
-/*==========================================================
-PANELS
-==========================================================*/
-
-.registry-panel{
-
-    border:1px solid #cfcfcf;
-
-    background:#ffffff;
-
+section:last-of-type {
+  border-bottom: none;
 }
 
-.registry-panel-title{
-
-    background:#efefef;
-
-    border-bottom:1px solid #cfcfcf;
-
-    padding:8px 12px;
-
-    font-size:12px;
-
-    font-weight:bold;
-
-    letter-spacing:2px;
-
+.eyebrow {
+  display: inline-block;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
-.registry-panel-content{
-
-    padding:14px;
-
+h1 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  margin-bottom: 20px;
+  font-weight: 800;
 }
 
-.registry-panel-content ul{
-
-    padding-left:18px;
-
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+  font-weight: 700;
 }
 
-.registry-panel-content li{
-
-    margin:5px 0;
-
+p {
+  margin-bottom: 16px;
+  color: var(--text);
 }
 
-
-/*==========================================================
-SECTIONS
-==========================================================*/
-
-.registry-section{
-
-    margin-top:45px;
-
+.lead {
+  font-size: 1.15rem;
+  color: var(--muted);
+  margin-bottom: 28px;
 }
 
-.registry-section-title{
-
-    border-bottom:2px solid #333;
-
-    padding-bottom:7px;
-
-    margin-bottom:18px;
-
-    font-size:12px;
-
-    font-weight:bold;
-
-    letter-spacing:2px;
-
+/* Lists */
+ul, ol {
+  margin-left: 20px;
+  margin-bottom: 16px;
 }
 
-
-/*==========================================================
-TABLES
-==========================================================*/
-
-.registry-table{
-
-    width:100%;
-
-    border-collapse:collapse;
-
+li {
+  margin-bottom: 10px;
+  padding-left: 4px;
 }
 
-.registry-table td{
-
-    padding:10px;
-
-    border-bottom:1px solid #e2e2e2;
-
-    vertical-align:top;
-
+li strong {
+  color: var(--text);
 }
 
-.registry-table td:first-child{
-
-    width:260px;
-
-    font-weight:bold;
-
-    color:#555;
-
-    letter-spacing:1px;
-
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 14px 28px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background-color 0.15s ease;
 }
 
-
-/*==========================================================
-STATUS BADGES
-==========================================================*/
-
-.registry-badge{
-
-    display:inline-block;
-
-    padding:2px 8px;
-
-    border:1px solid #999;
-
-    font-size:11px;
-
-    letter-spacing:1px;
-
-    margin-right:6px;
-
+.btn:hover {
+  background-color: var(--accent-hover);
 }
 
-
-/*==========================================================
-DIVIDER
-==========================================================*/
-
-.registry-divider{
-
-    border-top:1px solid #d8d8d8;
-
-    margin:40px 0;
-
+.btn-sub {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 10px;
 }
 
-
-/*==========================================================
-FOOTER
-==========================================================*/
-
-.registry-footer{
-
-    margin-top:70px;
-
-    border-top:2px solid #222;
-
-    padding-top:16px;
-
-    font-family:Consolas,monospace;
-
-    font-size:12px;
-
-    color:#666;
-
-    line-height:1.7;
-
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 0.95rem;
 }
 
-
-/*==========================================================
-LINKS
-==========================================================*/
-
-a{
-
-    color:#111;
-
-    text-decoration:none;
-
+th, td {
+  text-align: left;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
 }
 
-a:hover{
-
-    text-decoration:underline;
-
+th {
+  background-color: var(--surface);
+  font-weight: 600;
+  width: 35%;
 }
 
-
-/*==========================================================
-PRINT
-==========================================================*/
-
-@media print{
-
-body{
-
-    padding:20px;
-
+/* FAQ Box */
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 16px;
 }
 
-.registry-grid{
-
-    grid-template-columns:repeat(2,1fr);
-
+.faq-item h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  font-weight: 700;
 }
 
+.faq-item p {
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* Footer */
+footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 40px 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+footer p {
+  margin-bottom: 8px;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.75rem; }
+  nav a { margin-left: 14px; font-size: 0.9rem; }
+  th, td { display: block; width: 100%; }
+  th { border-bottom: none; padding-bottom: 4px; }
+  td { padding-top: 4px; }
 }
