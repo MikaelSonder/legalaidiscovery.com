@@ -216,3 +216,42 @@ footer p {
   th { border-bottom: none; padding-bottom: 4px; }
   td { padding-top: 4px; }
 }
+/* Fix för 4-kolumns jämförelsetabell */
+.compare-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.compare-table th,
+.compare-table td {
+  width: auto;
+  padding: 12px 14px;
+  vertical-align: top;
+  word-wrap: break-word;
+}
+
+.compare-table th:first-child {
+  width: 20%;
+}
+
+.compare-table th:nth-child(2),
+.compare-table th:nth-child(3) {
+  width: 24%;
+}
+
+/* Lyfter fram din kolumn (kolumn 4) */
+.compare-table th:nth-child(4),
+.compare-table td:nth-child(4) {
+  width: 32%;
+  background-color: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+@media (max-width: 650px) {
+  .compare-table {
+    display: block;
+    overflow-x: auto;
+    table-layout: auto;
+  }
+}
+
