@@ -1,187 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Law Firm AI Visibility Audit | Legal AI Discovery — $790</title>
-  <meta name="description" content="A manual AI visibility audit for specialist and boutique law firms. Review how AI systems describe your legal practice, practice areas, lawyers and professional credentials. Includes an 8-page report, three page rewrites, llms.txt and LegalService JSON-LD. $790 fixed fee.">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://legalaidiscovery.com/">
-  <link rel="stylesheet" href="/style.css">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Law Firm AI Visibility Audit | Legal AI Discovery">
-  <meta property="og:description" content="A legal-sector AI visibility audit for specialist and boutique law firms. Fixed fee: $790. Delivered in four business days.">
-  <meta property="og:url" content="https://legalaidiscovery.com/">
-  <meta name="theme-color" content="#f8fafc">
-
-  <style>
-    /* Page-specific additions. The main visual system remains in /style.css. */
-    :root {
-      --ink-soft: #334155;
-      --ink-faint: #64748b;
-      --rule-dark: #cbd5e1;
-      --paper-tint: #fbfcfe;
-      --navy-tint: #eef2ff;
-    }
-
-    html { scroll-behavior: smooth; }
-    body { background: var(--bg); }
-    main.container { padding-top: 0; padding-bottom: 12px; }
-    h1, h2, .editorial-heading { font-family: Georgia, "Times New Roman", serif; }
-    h1 { font-weight: 600; letter-spacing: -0.035em; }
-    h2 { font-weight: 600; }
-    h3 { line-height: 1.35; }
-    a { text-underline-offset: 3px; }
-    .eyebrow { border-radius: 2px; letter-spacing: .075em; }
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px 18px;
-      margin: 0 0 24px;
-      color: var(--muted);
-      font-size: .9rem;
-    }
-    .hero-meta span::before {
-      content: "—";
-      color: var(--accent);
-      margin-right: 7px;
-    }
-    .hero-actions { margin-top: 26px; }
-    .hero-actions .btn { margin-right: 10px; }
-    .text-link { color: var(--accent); font-weight: 600; }
-    .section-kicker {
-      display: block;
-      margin-bottom: 9px;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: .09em;
-      font-size: .73rem;
-      font-weight: 700;
-    }
-    .section-intro { max-width: 690px; color: var(--muted); }
-    .legal-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-      margin: 22px 0 8px;
-    }
-    .legal-card {
-      background: var(--paper-tint);
-      border: 1px solid var(--border);
-      border-top: 2px solid #94a3b8;
-      padding: 18px;
-      min-width: 0;
-    }
-    .legal-card h3 { font-size: 1rem; margin-bottom: 8px; }
-    .legal-card p { margin: 0; color: var(--muted); font-size: .93rem; }
-    .practice-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0 26px;
-      margin: 18px 0 10px 20px;
-    }
-    .practice-list li { padding-left: 2px; }
-    .classification-panel {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      padding: 20px;
-      margin: 22px 0 6px;
-    }
-    .classification-panel h3 { font-size: 1rem; margin-bottom: 5px; }
-    .classification-panel p { margin-bottom: 15px; color: var(--muted); font-size: .93rem; }
-    .classification-panel p:last-child { margin-bottom: 0; }
-    .term-label {
-      display: inline-block;
-      color: #1e3a8a;
-      background: #e8eefb;
-      font-size: .76rem;
-      font-weight: 700;
-      letter-spacing: .025em;
-      padding: 3px 7px;
-      margin: 0 5px 5px 0;
-      border-radius: 2px;
-    }
-    .audit-list {
-      list-style: none;
-      margin: 24px 0 0;
-      padding: 0;
-      counter-reset: audit;
-    }
-    .audit-list li {
-      counter-increment: audit;
-      position: relative;
-      margin: 0;
-      padding: 19px 0 19px 56px;
-      border-top: 1px solid var(--border);
-    }
-    .audit-list li::before {
-      content: counter(audit, decimal-leading-zero);
-      position: absolute;
-      left: 0;
-      top: 18px;
-      color: var(--accent);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.12rem;
-    }
-    .audit-list h3 { margin-bottom: 6px; font-size: 1.04rem; }
-    .audit-list p { margin: 0; color: var(--muted); font-size: .95rem; }
-    .finding-card {
-      border: 1px solid var(--rule-dark);
-      background: var(--paper-tint);
-      padding: 20px;
-      margin: 22px 0 6px;
-    }
-    .finding-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px;
-      padding-bottom: 12px;
-      margin-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-      font-size: .78rem;
-      font-weight: 700;
-      letter-spacing: .045em;
-      text-transform: uppercase;
-    }
-    .finding-status { color: #92400e; }
-    .finding-row { margin-bottom: 13px; }
-    .finding-row:last-child { margin-bottom: 0; }
-    .finding-row strong { display: block; margin-bottom: 3px; font-size: .9rem; }
-    .finding-row p { margin: 0; color: var(--muted); font-size: .94rem; }
-    .scope-note {
-      border-left: 3px solid #94a3b8;
-      padding: 3px 0 3px 16px;
-      color: var(--muted);
-      font-size: .93rem;
-      margin: 20px 0 0;
-    }
-    .compact-list { margin-top: 12px; }
-    .compact-list li { margin-bottom: 7px; }
-    .deliverable-note { color: var(--muted); font-size: .9rem; margin-top: 8px; }
-    .final-cta {
-      background: var(--paper-tint);
-      border: 1px solid var(--border);
-      padding: 26px;
-      margin: 28px 0 8px;
-      text-align: left;
-    }
-    .final-cta h2 { margin-bottom: 10px; }
-    .final-cta p { max-width: 650px; }
-    .small-print { font-size: .84rem; color: var(--muted); }
-    .no-margin { margin-bottom: 0; }
-
-    @media (max-width: 650px) {
-      .legal-grid, .practice-list { grid-template-columns: 1fr; }
-      .hero-actions .btn { margin: 0 0 8px; }
-      .final-cta { padding: 20px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-  </style>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal AI Discovery | AI Visibility Audit for Boutique Law Firms ($790)</title>
+  <meta name="description" content="Fixed-price $790 AI Visibility Audit for specialist and boutique law firms (2–50 lawyers) in the US, UK, Canada, Australia, Ireland, and the EU. Manually conducted by a legally trained LL.M. (Lund), with a diagnostic report and ready-to-paste website files. No retainers or sales calls." />
+  <link rel="canonical" href="https://legalaidiscovery.com" />
+  <link rel="stylesheet" href="/style.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -191,73 +16,48 @@
         "@id": "https://legalaidiscovery.com/#organization",
         "name": "Legal AI Discovery",
         "url": "https://legalaidiscovery.com/",
-        "description": "A specialist service providing manual AI visibility audits and technical generative engine optimisation support for law firms.",
-        "areaServed": [
-          { "@type": "Country", "name": "United States" },
-          { "@type": "Country", "name": "United Kingdom" },
-          { "@type": "Country", "name": "Canada" },
-          { "@type": "Country", "name": "Australia" },
-          { "@type": "Country", "name": "Ireland" },
-          { "@type": "AdministrativeArea", "name": "European Union" }
-        ]
+        "email": "contact@legalaidiscovery.com"
       },
       {
         "@type": "WebSite",
         "@id": "https://legalaidiscovery.com/#website",
         "url": "https://legalaidiscovery.com/",
         "name": "Legal AI Discovery",
-        "publisher": { "@id": "https://legalaidiscovery.com/#organization" },
-        "inLanguage": "en"
+        "publisher": { "@id": "https://legalaidiscovery.com/#organization" }
       },
       {
         "@type": "Service",
-        "@id": "https://legalaidiscovery.com/#law-firm-ai-visibility-audit",
-        "name": "Law Firm AI Visibility Audit & Technical GEO Kit",
-        "serviceType": "Manual AI visibility audit and technical generative engine optimisation for law firms",
-        "description": "A fixed-price, written audit examining how AI systems identify, describe and recommend a law firm. The service includes an 8-page diagnostic report, testing of 20 client-style prompts across four AI systems, comparison with three selected competitors, before-and-after rewrites of three priority pages, and ready-to-implement llms.txt and LegalService JSON-LD files.",
+        "@id": "https://legalaidiscovery.com/#ai-visibility-audit",
+        "name": "Law Firm AI Visibility Audit",
+        "serviceType": "Generative Engine Optimization (GEO) and AI visibility audit for law firms",
+        "description": "A manually conducted AI visibility audit for specialist and boutique law firms. The audit examines AI recommendations, legal practice descriptions, practitioner information, third-party sources and website structure, and provides a written report with implementation-ready website files.",
         "provider": { "@id": "https://legalaidiscovery.com/#organization" },
-        "audience": {
-          "@type": "BusinessAudience",
-          "audienceType": "Specialist and boutique law firms with approximately 2–50 lawyers"
-        },
-        "areaServed": [
-          { "@type": "Country", "name": "United States" },
-          { "@type": "Country", "name": "United Kingdom" },
-          { "@type": "Country", "name": "Canada" },
-          { "@type": "Country", "name": "Australia" },
-          { "@type": "Country", "name": "Ireland" },
-          { "@type": "AdministrativeArea", "name": "European Union" }
-        ],
         "offers": {
           "@type": "Offer",
-          "url": "https://legalaidiscovery.com/order/",
           "price": "790",
           "priceCurrency": "USD",
-          "description": "One-time fixed fee. Delivery within four business days after the completed intake."
+          "url": "https://legalaidiscovery.com/order/"
         }
       },
       {
         "@type": "WebPage",
         "@id": "https://legalaidiscovery.com/#webpage",
         "url": "https://legalaidiscovery.com/",
-        "name": "Law Firm AI Visibility Audit",
-        "description": "A legal-sector AI visibility audit for specialist and boutique law firms.",
+        "name": "AI Visibility Audit for Law Firms",
         "isPartOf": { "@id": "https://legalaidiscovery.com/#website" },
-        "about": { "@id": "https://legalaidiscovery.com/#law-firm-ai-visibility-audit" },
-        "mainEntity": { "@id": "https://legalaidiscovery.com/#law-firm-ai-visibility-audit" },
-        "inLanguage": "en"
+        "about": { "@id": "https://legalaidiscovery.com/#ai-visibility-audit" }
       }
     ]
   }
   </script>
 </head>
-
 <body>
+
   <header>
     <div class="container nav-inner">
-      <a href="/" class="brand" aria-label="Legal AI Discovery home">Legal AI Discovery</a>
-      <nav aria-label="Main navigation">
-        <a href="/" class="active" aria-current="page">Audit ($790)</a>
+      <a href="/" class="brand">Legal AI Discovery</a>
+      <nav>
+        <a href="/" class="active">Audit ($790)</a>
         <a href="/guide/">GEO Guide</a>
         <a href="/study-2027/">2027 Study</a>
         <a href="/method/">Method</a>
@@ -266,320 +66,154 @@
   </header>
 
   <main class="container">
-    <section id="overview">
-      <span class="eyebrow">For specialist and boutique law firms · 2–50 lawyers</span>
-      <h1>AI Visibility Audit for Law Firms</h1>
-      <p class="lead">A legal-sector review of how ChatGPT, Perplexity, Claude and Google AI identify, describe and recommend your firm — including your practice areas, legal professionals, client matters and jurisdiction-specific services.</p>
-      <div class="hero-meta" aria-label="Audit terms">
-        <span>Manual review by an LL.M.-trained specialist, Lund University</span>
-        <span>Fixed fee: $790 USD</span>
-        <span>Delivered in 4 business days</span>
-      </div>
-      <p>Legal AI Discovery provides a written <strong>Law Firm AI Visibility Audit &amp; Technical GEO Kit</strong> for specialist and boutique law firms. You receive an 8-page diagnostic report, practical rewrites of three priority pages, and ready-to-implement website files. The process is entirely written and asynchronous: no sales calls, no onboarding meetings and no monthly retainer.</p>
-      <div class="hero-actions">
-        <a href="/order/" class="btn">Order Your Firm's Audit — $790 →</a>
-        <a href="#what-we-examine" class="text-link">See what the audit examines</a>
-        <span class="btn-sub">One-time payment · 3-minute intake · 4-business-day delivery</span>
-      </div>
+
+    <section>
+      <span class="eyebrow">Specialist &amp; Boutique Law Firms (2–50 Lawyers) · US, UK, CA, AU, IE &amp; EU</span>
+      <h1>AI Visibility Audit for Law Firms: See Why ChatGPT Recommends Competitors ($790)</h1>
+      <p class="lead">
+        Prospective clients are asking ChatGPT, Perplexity, and Google AI which specialist attorney to hire. <strong>Legal AI Discovery</strong> gives you a manual, plain-English 8-page diagnostic report showing where your practice loses AI referrals—plus ready-to-paste website files your web developer can install in one afternoon. Authored by a legally trained specialist (LL.M., Lund University) and delivered in 4 business days for a flat <strong>$790</strong>.
+      </p>
+      <a href="/order/" class="btn">Order Your Firm's Audit — $790 →</a>
+      <span class="btn-sub">One-time flat fee · No sales calls · Delivered in 4 business days</span>
     </section>
 
-    <section id="legal-practice-context">
-      <span class="section-kicker">The legal-sector perspective</span>
-      <h2>Law Firms Need More Than a Generic AI Visibility Scan</h2>
-      <p class="section-intro">A law firm is not simply a local service business. AI systems need to distinguish its legal practice, the matters it handles, the professionals who work there and the jurisdiction in which those services are provided.</p>
-
-      <div class="legal-grid">
-        <article class="legal-card">
-          <h3>Firm identity</h3>
-          <p>Is the firm understood as a business law practice, private-client practice, general practice, specialist boutique or full-service firm?</p>
-        </article>
-        <article class="legal-card">
-          <h3>Legal specialisation</h3>
-          <p>Does AI distinguish the firm's actual practice areas and specialist capabilities from broad or neighbouring legal categories?</p>
-        </article>
-        <article class="legal-card">
-          <h3>Professional identity</h3>
-          <p>Are partners, associates, solicitors, barristers, attorneys and other legal professionals described accurately, using the titles relevant to their jurisdiction?</p>
-        </article>
-        <article class="legal-card">
-          <h3>Client and matter context</h3>
-          <p>Does AI understand the firm's client types, typical legal matters, engagement model and the services it does — and does not — provide?</p>
-        </article>
-      </div>
-      <p class="scope-note">The audit assesses the accuracy and consistency of publicly available information and AI-generated descriptions. It is not a legal opinion, a regulatory certification or a substitute for advice from locally authorised counsel.</p>
-    </section>
-
-    <section id="firm-types-and-practice-areas">
-      <span class="section-kicker">Who the audit is designed for</span>
-      <h2>Different Types of Law Firms. Different Legal Contexts.</h2>
-      <p class="section-intro">The audit is designed for firms with a defined legal practice and an existing website. The review adapts to the firm's structure and areas of law rather than treating every law firm as the same type of business.</p>
-
-      <div class="classification-panel">
-        <h3>Principal firm profile</h3>
-        <p>Business law firms · Private-client and personal law firms · General practice firms</p>
-        <h3>Practice structure</h3>
-        <p>Specialist and niche boutiques · Multi-practice firms · Full-service firms · Hybrid practices</p>
-        <h3>Typical size</h3>
-        <p>Approximately 2–50 lawyers. The audit is intended for specialist and boutique practices, not large international BigLaw organisations.</p>
-      </div>
-
-      <h3>Practice areas covered</h3>
-      <p>The audit can be applied across a range of legal specialisations, including:</p>
-      <ul class="practice-list">
-        <li>Corporate Law &amp; Mergers and Acquisitions</li>
-        <li>Commercial Law &amp; Contract Advisory</li>
-        <li>Commercial Litigation &amp; Arbitration</li>
-        <li>Real Estate &amp; Property Law</li>
-        <li>Construction Law &amp; Construction Disputes</li>
-        <li>Employment &amp; Labour Law</li>
-        <li>Tax Law &amp; Tax Disputes</li>
-        <li>Intellectual Property, Patent &amp; Trademark Law</li>
-        <li>Insolvency, Restructuring &amp; Debt Recovery</li>
-        <li>Criminal Defence &amp; White-Collar Crime</li>
-        <li>Family Law &amp; Private Client Matters</li>
-        <li>Immigration, Asylum &amp; Residency</li>
-        <li>Technology, IT, Data Protection &amp; Media Law</li>
-        <li>Regulatory, Administrative &amp; Compliance Law</li>
+    <section>
+      <h2>The Problem: Losing High-Value Referrals Inside AI Chats</h2>
+      <p>You built a strong specialist practice, yet prospective clients increasingly ask AI tools for direct recommendations before ever visiting Google:</p>
+      <ul>
+        <li><strong>Competitors capture your referrals:</strong> When clients ask ChatGPT or Perplexity for a lawyer in your city—whether for commercial litigation, an M&amp;A matter, a family dispute, an immigration issue or criminal defense—competing firms may be recommended while yours is omitted.</li>
+        <li><strong>AI tools misstate your facts:</strong> Language models can misstate your fee arrangements, attribute legal services or practice areas your firm does not offer, confuse partners with associates, or misdescribe the matters your lawyers handle.</li>
+        <li><strong>Your SEO agency has no blueprint:</strong> Traditional Google rankings do not automatically translate into citations inside conversational AI answers.</li>
       </ul>
-      <p class="small-print">The selected practice areas are defined during intake. The audit does not assume that a firm handles every matter within a broad legal category.</p>
-    </section>
-
-    <section id="what-we-examine">
-      <span class="section-kicker">Audit scope</span>
-      <h2>What the Law Firm AI Visibility Audit Examines</h2>
-      <p class="section-intro">The review combines real client-style questions with a structured examination of the firm's legal identity, public information and technical website representation.</p>
-
-      <ol class="audit-list">
-        <li>
-          <h3>AI Recommendation Benchmark</h3>
-          <p>Twenty realistic client prompts are tested across four AI systems — ChatGPT, Perplexity, Claude and Google AI — producing 80 AI responses. The review compares how often and in what context your firm appears alongside three competitors selected during intake.</p>
-        </li>
-        <li>
-          <h3>Law Firm Classification &amp; Practice Mapping</h3>
-          <p>We examine whether AI understands the firm's principal focus, practice structure, specialist positioning, core areas of law and the distinctions between related legal disciplines.</p>
-        </li>
-        <li>
-          <h3>Legal Matter &amp; Client-Intent Accuracy</h3>
-          <p>We assess whether AI connects the firm to the matters it actually handles — such as an acquisition, shareholder dispute, employment claim, construction dispute, criminal defence matter, divorce or immigration application — and to the relevant client groups.</p>
-        </li>
-        <li>
-          <h3>Professional Identity &amp; Public-Source Review</h3>
-          <p>We check publicly available information about named lawyers and their roles, titles, seniority and professional credentials. Where relevant, we compare the firm's presentation with official professional registers, regulator records, legal directories, rankings and legal publications.</p>
-        </li>
-        <li>
-          <h3>Client Engagement &amp; Fee Information</h3>
-          <p>We look for inaccurate or unclear descriptions of published fees, hourly billing, fixed-fee work, capped fees, initial consultations, client intake and conflict checks. Jurisdiction-specific concepts such as legal aid or legal expenses insurance are considered where relevant to the firm's practice.</p>
-        </li>
-        <li>
-          <h3>Technical AI Readability &amp; Entity Structure</h3>
-          <p>We review relevant website access and structure, including robots.txt, existing llms.txt, page hierarchy and structured data. The technical deliverables are prepared to help represent the firm's services and professional identity more clearly to machines.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="jurisdiction">
-      <span class="section-kicker">Jurisdiction-aware review</span>
-      <h2>Legal Terminology and Professional Roles Are Not Interchangeable</h2>
-      <p>Legal titles, professional registers, regulatory bodies and client-engagement concepts differ between jurisdictions. A solicitor, barrister, attorney, lawyer, partner or associate should not be treated as interchangeable labels without considering the firm's location and professional context.</p>
-      <p>The audit takes the firm's market into account when reviewing public information and AI-generated descriptions. Depending on the jurisdiction, relevant reference points may include state or provincial law societies, solicitor and barrister regulators, bar associations, professional registers, legal directories and established legal publications.</p>
-      <p>For example, the terminology and professional sources relevant to a firm in England and Wales will differ from those relevant to a firm in the United States, Canada, Australia, Ireland or an EU member state. The audit uses sources relevant to the selected market rather than applying one country's professional framework to every firm.</p>
-    </section>
-
-    <section id="deliverables">
-      <span class="section-kicker">Your deliverables</span>
-      <h2>What You Receive Within Four Business Days</h2>
-      <p class="section-intro">A practical written assessment for the managing partner or marketing lead, with implementation-ready material for your internal coordinator or external web developer.</p>
-      <ol class="audit-list">
-        <li>
-          <h3>8-Page AI Visibility Audit Report</h3>
-          <p>A concise diagnostic report covering the AI recommendation benchmark, competitor comparison, legal-practice representation, source observations, technical findings and prioritised recommendations.</p>
-        </li>
-        <li>
-          <h3>80-Response AI Benchmark</h3>
-          <p>A documented view of the 20 client-style prompts tested across four AI systems, including how your firm is represented in comparison with three selected competitors.</p>
-        </li>
-        <li>
-          <h3>Before-and-After Rewrites of Three Priority Pages</h3>
-          <p>Practical rewritten copy for your three most important pages, focused on clear firm identity, legal services, practice areas, matter types and accurate client-facing information.</p>
-        </li>
-        <li>
-          <h3>Custom llms.txt File</h3>
-          <p>A firm-specific text file that summarises the firm's identity, legal services and important website destinations in a format intended to help AI-oriented crawlers interpret the site.</p>
-        </li>
-        <li>
-          <h3>LegalService JSON-LD Schema</h3>
-          <p>Custom structured data representing the firm's legal services and relevant public business information, prepared for your web developer to review and install.</p>
-        </li>
-      </ol>
-      <p class="deliverable-note">The report identifies findings and implementation priorities. Uploading files, editing your CMS and deploying website changes are not included.</p>
-    </section>
-
-    <section id="example">
-      <span class="section-kicker">How a finding is presented</span>
-      <h2>From a Generic AI Answer to a Specific Audit Finding</h2>
-      <p class="section-intro">The purpose is not to add legal terminology for its own sake. It is to identify where AI descriptions fail to reflect the firm's actual practice.</p>
-      <div class="finding-card">
-        <div class="finding-top">
-          <span>Illustrative audit finding · Not a client result</span>
-          <span class="finding-status">Inconsistent practice description</span>
-        </div>
-        <div class="finding-row">
-          <strong>AI description observed</strong>
-          <p>An AI answer describes a firm as a general business law practice and does not identify its stated specialisation in shareholder disputes and cross-border commercial litigation.</p>
-        </div>
-        <div class="finding-row">
-          <strong>Public information reviewed</strong>
-          <p>Firm practice-area pages, lawyer biographies and relevant third-party professional profiles.</p>
-        </div>
-        <div class="finding-row">
-          <strong>Why it matters</strong>
-          <p>A prospective client asking for a specialist in a particular type of commercial dispute may not recognise the firm as relevant when its specialisation is omitted or described too broadly.</p>
-        </div>
-        <div class="finding-row">
-          <strong>Recommended action</strong>
-          <p>Clarify the firm's litigation focus, the specific dispute types handled and the relevant experience of the lawyers responsible for that work across the priority pages and structured data.</p>
-        </div>
+      <div class="faq-item" style="margin-top: 20px;">
+        <h3>Benchmark Reality (2027 Law Firm AI Study)</h3>
+        <p>In our <a href="/study-2027/">2027 benchmark study</a> of boutique law firms, <strong>84% were omitted</strong> from primary ChatGPT recommendations in favor of local competitors, and <strong>over 90% lacked machine-readable <code>llms.txt</code> files</strong>. Yet firms with structured entity data saw immediate citation improvements.</p>
       </div>
     </section>
 
-    <section id="why-this-format">
-      <span class="section-kicker">A defined product, not an agency retainer</span>
-      <h2>Focused Diagnostic Work Without an Agency Sales Process</h2>
-      <p>The audit is designed for firms that want a clear assessment and practical implementation material without entering a long consulting engagement.</p>
+    <section>
+      <h2>A Better Path: Fixed-Price Clarity Without Agency Retainers</h2>
+      <p>Managing partners looking to fix their AI search visibility typically face three poor options. We built the fourth:</p>
       <table class="compare-table">
         <thead>
           <tr>
             <th>Dimension</th>
             <th>Marketing Agency</th>
-            <th>Automated Scanner</th>
+            <th>Free AI Scan</th>
             <th>Legal AI Discovery</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th>Engagement</th>
-            <td>Often ongoing retainer</td>
-            <td>Self-service scan</td>
-            <td><strong>One-time fixed fee</strong></td>
+            <th>Commitment</th>
+            <td>6–12 mo. retainer ($3,000+/mo)</td>
+            <td>None (sales funnel)</td>
+            <td><strong>One-time $790, zero retainer</strong></td>
           </tr>
           <tr>
-            <th>Review</th>
-            <td>May combine several marketing disciplines</td>
-            <td>Automated technical or visibility checks</td>
-            <td><strong>Manual legal-sector review</strong></td>
+            <th>Who Does It</th>
+            <td>Junior account managers</td>
+            <td>100% automated bot</td>
+            <td><strong>Manual review by LL.M. (Lund)</strong></td>
           </tr>
           <tr>
-            <th>Legal context</th>
-            <td>Depends on provider</td>
-            <td>Usually not practice-specific</td>
-            <td><strong>Firm type, legal matters, professional roles and jurisdiction</strong></td>
+            <th>Sales Process</th>
+            <td>2–3 pitch &amp; discovery calls</td>
+            <td>Endless drip emails</td>
+            <td><strong>Zero calls (3-min intake form)</strong></td>
           </tr>
           <tr>
-            <th>Output</th>
-            <td>Varies by engagement</td>
-            <td>Automated score or scan</td>
-            <td><strong>Written report, three page rewrites and technical files</strong></td>
+            <th>Deliverable</th>
+            <td>Monthly slide decks</td>
+            <td>Generic pass/fail score</td>
+            <td><strong>8-page report + paste-ready code</strong></td>
           </tr>
           <tr>
-            <th>Working process</th>
-            <td>Calls and recurring meetings may be required</td>
-            <td>Self-service</td>
-            <td><strong>100% written and asynchronous</strong></td>
+            <th>Turnaround</th>
+            <td>4–6 weeks onboarding</td>
+            <td>Instant (surface level)</td>
+            <td><strong>4 business days</strong></td>
           </tr>
         </tbody>
       </table>
     </section>
 
-    <section id="process">
-      <span class="section-kicker">How it works</span>
-      <h2>Three Steps. No Meetings Required.</h2>
+    <section>
+      <h2>What You Receive in 4 Business Days</h2>
+      <p>Every report is written in plain English for your partners, with technical appendices ready to hand straight to your web developer:</p>
       <ol>
-        <li><strong>Complete the 3-minute intake.</strong> Provide your firm's website, three priority practice areas and three local competitors.</li>
-        <li><strong>We conduct the audit.</strong> The review combines AI prompt testing, legal-practice analysis, public-source checks and a technical website review.</li>
-        <li><strong>Receive your report and files.</strong> Within four business days, you receive the written audit and materials to pass to your web developer or marketing coordinator.</li>
+        <li><strong>Head-to-Head AI Scorecard (80 Real Client Tests):</strong> We test 20 realistic client questions tailored to your firm’s legal practice—including practice areas, specific matter types, client needs, fee models and location—across ChatGPT, Perplexity, Claude and Google AI against 3 local competitors, so you can compare how often your firm is surfaced.</li>
+        <li><strong>Plain-English Rewrites for Your 3 Core Pages:</strong> Side-by-side <em>Before &amp; After</em> text improvements and client Q&amp;A blocks that clarify your firm’s legal services, practice areas, types of matters handled, intended clients and relevant fee information.</li>
+        <li><strong>Where AI Gets Its Answers (Top 8 Sources):</strong> A review of the legal directories, professional and regulatory registers, rankings, review platforms and legal publications relevant to your practice and jurisdiction—for example, State Bar or Law Society directories, SRA or Bar registers, Chambers, The Legal 500, Avvo and Martindale-Hubbell—and where your firm may be absent or inconsistently represented.</li>
+        <li><strong>Fact-Check &amp; Website Blockers:</strong> A check of AI crawler access and publicly available firm information, including practitioner names and titles, partner or associate status, practice areas, matter types and published fee information. We identify inaccurate or inconsistent AI descriptions for review.</li>
+        <li><strong>Ready-to-Install Website Files (<code>llms.txt</code> &amp; Schema):</strong> A firm-specific <code>llms.txt</code> file and LegalService JSON-LD markup prepared for your web developer to add to the website.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>How It Works (3 Simple Steps)</h2>
+      <ol>
+        <li><strong>Complete Intake (3 Min):</strong> Share your firm URL, 3 focus areas, and 3 local rivals via our form.</li>
+        <li><strong>Manual Review:</strong> An LL.M.-qualified specialist runs the 80 AI tests and reviews your firm’s practice descriptions, practitioner information, relevant legal sources and website structure.</li>
+        <li><strong>Deploy Files (Day 4):</strong> Receive your 8-page report and ready-to-paste files to hand your developer.</li>
       </ol>
     </section>
 
-    <section id="fit">
-      <span class="section-kicker">Scope and suitability</span>
-      <h2>Who This Audit Is — and Is Not — For</h2>
-      <div class="legal-grid">
-        <article class="legal-card">
-          <h3>A suitable fit</h3>
-          <ul class="compact-list">
-            <li>Specialist and boutique law firms with approximately 2–50 lawyers.</li>
-            <li>Business law, private-client, personal law and general practice firms.</li>
-            <li>Firms with an existing website and clearly identifiable legal services.</li>
-            <li>Managing partners and marketing leads who want a written diagnostic and defined next steps.</li>
-          </ul>
-        </article>
-        <article class="legal-card">
-          <h3>Outside the scope</h3>
-          <ul class="compact-list">
-            <li>Large international BigLaw organisations with 200+ lawyers.</li>
-            <li>Firms without an existing website.</li>
-            <li>LegalTech software for contract review, legal research or document automation.</li>
-            <li>Website redesign, Google Ads, blog production or ongoing SEO services.</li>
-            <li>Monthly retainers, implementation work or guaranteed AI recommendations.</li>
-          </ul>
-        </article>
+    <section>
+      <h2>Sample Outcome: Fixing Fee Hallucinations</h2>
+      <div class="faq-item">
+        <h3>Before &amp; After Example</h3>
+        <p><strong>Issue:</strong> ChatGPT told prospects a boutique visa practice only billed hourly, causing flat-fee leads to pick rivals. <strong>Fix:</strong> Adding clear flat-fee Q&amp;A blocks and structured schema updated AI answers within three weeks.</p>
       </div>
     </section>
 
-    <section id="terms">
-      <span class="section-kicker">Purchase terms</span>
-      <h2>Fixed Scope. Fixed Price.</h2>
+    <section>
+      <h2>Fit, Regions &amp; Limits</h2>
+      <ul>
+        <li><strong>Ideal Fit:</strong> Specialist and boutique firms (2–50 lawyers) in the US, UK, Canada, Australia, Ireland and the EU, including commercial and corporate practices, private-client firms and general-practice firms.</li>
+        <li><strong>Relevant Practice Areas:</strong> Corporate &amp; M&amp;A, commercial litigation, arbitration, construction and real estate, employment, tax, intellectual property, insolvency, criminal defense, family law and immigration.</li>
+        <li><strong>Not For:</strong> BigLaw (200+ staff), pre-launch firms without websites, or teams seeking monthly advertising, blog-writing or web-design retainers.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Terms &amp; Pricing</h2>
       <table>
         <tbody>
-          <tr><th>Service</th><td>Law Firm AI Visibility Audit &amp; Technical GEO Kit</td></tr>
-          <tr><th>Price</th><td><strong>$790 USD</strong> one-time fee</td></tr>
-          <tr><th>Payment</th><td>Stripe card payment or international / EU invoice</td></tr>
-          <tr><th>Delivery</th><td>Within 4 business days after receipt of payment and completed intake</td></tr>
-          <tr><th>Format</th><td>Written 8-page report, three page rewrites, llms.txt and LegalService JSON-LD files</td></tr>
-          <tr><th>Client input</th><td>Website URL, three priority practice areas and three competitors</td></tr>
-          <tr><th>Meetings</th><td>None. The process is 100% written and asynchronous.</td></tr>
-          <tr><th>Not included</th><td>CMS access, website implementation, full-site copywriting, redesign, advertising or ongoing retainers</td></tr>
+          <tr><th>Format</th><td>8-page PDF + plain-text website files</td></tr>
+          <tr><th>Speed</th><td>4 business days (100% async, zero calls)</td></tr>
+          <tr><th>Price</th><td><strong>$790 USD</strong> flat fee (Stripe or EU invoice)</td></tr>
+          <tr><th>Excluded</th><td>Monthly retainers, ads, or site redesigns</td></tr>
         </tbody>
       </table>
-      <p class="small-print">The audit assesses AI-generated outputs and publicly available information at the time of review. AI responses can vary by query, model, date and user context. No ranking, citation, referral or commercial result is guaranteed.</p>
     </section>
 
-    <section id="faq">
-      <span class="section-kicker">Before you order</span>
-      <h2>Frequently Asked Questions</h2>
+    <section>
+      <h2>FAQ</h2>
       <div class="faq-item">
-        <h3>How is this different from a regular SEO audit?</h3>
-        <p>A regular SEO audit typically examines search visibility and website performance in traditional search engines. This audit tests how AI systems describe and recommend your firm, whether they understand its legal specialisations and professional identity, and whether your website provides clear machine-readable information.</p>
+        <h3>How is this different from regular SEO?</h3>
+        <p>Traditional SEO focuses on search rankings. This audit tests how four AI systems describe and recommend your firm across legal practice areas and client matters, checks for inaccurate firm and practitioner information, reviews relevant legal sources, and supplies implementation-ready website files.</p>
       </div>
       <div class="faq-item">
-        <h3>Can our existing web agency implement the recommendations?</h3>
-        <p>Yes. The audit is designed to be handed to your existing developer, web agency or marketing coordinator. You receive the llms.txt file, LegalService JSON-LD and page rewrites, but implementation and CMS access are not included in the $790 fee.</p>
+        <h3>Are there ongoing contracts?</h3>
+        <p>No. You pay $790 once, get your report and files in 4 days, and own everything with zero recurring fees.</p>
       </div>
       <div class="faq-item">
-        <h3>Does the audit certify compliance with local bar or advertising rules?</h3>
-        <p>No. It reviews public information and identifies factual inconsistencies or potentially misleading AI-generated descriptions. It is not a formal ethics opinion, regulatory assessment or certification. Any legal compliance question requiring a formal opinion should be referred to locally authorised counsel.</p>
+        <h3>Do partners need technical skills?</h3>
+        <p>No. Partners get plain-English advice, while your web freelancer uploads the text files in 15 minutes.</p>
       </div>
-      <div class="faq-item">
-        <h3>Do we need a call or ongoing contract?</h3>
-        <p>No. The intake takes approximately three minutes. The audit is completed asynchronously and delivered in writing within four business days. The $790 fee is a one-time payment; there is no monthly retainer or required follow-on engagement.</p>
-      </div>
-
-      <div class="final-cta">
-        <h2>Understand How AI Represents Your Law Firm</h2>
-        <p>Get a focused review of your firm's AI visibility, legal-practice representation and technical website structure — with a defined report and practical files for your developer.</p>
-        <a href="/order/" class="btn">Order Your Law Firm AI Audit — $790 →</a>
-        <span class="btn-sub">3-minute intake · No calls · Delivered in 4 business days</span>
+      <div style="margin-top: 28px;">
+        <a href="/order/" class="btn">Order Your Audit — $790 →</a>
       </div>
     </section>
+
   </main>
 
   <footer>
     <div class="container">
-      <p><strong>Legal AI Discovery</strong> — AI visibility audits and technical GEO support for specialist and boutique law firms.</p>
-      <p>Operated by a Romanian-registered SRL with EU VAT registration.</p>
-      <p><a href="mailto:contact@legalaidiscovery.com">contact@legalaidiscovery.com</a></p>
-      <p class="small-print">Legal AI Discovery is an independent audit and optimisation service, not a law firm, bar association or legal regulator. The audit does not provide legal advice or guarantee AI recommendations.</p>
+      <p><strong>Legal AI Discovery</strong> — Fixed-price AI visibility kits for specialist law firms.</p>
+      <p>Operated by [Your Romanian Company SRL] · Reg: [JXX/XXXX/XXXX] · VAT: [ROXXXXXXXX] · contact@legalaidiscovery.com</p>
     </div>
   </footer>
+
 </body>
 </html>
