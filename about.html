@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f8fafc" />
+  <meta name="theme-color" content="#f1f5f9" />
 
   <title>About | Legal AI Discovery</title>
-  <meta name="description" content="Learn who is behind Legal AI Discovery: a founder-led service combining legal education from Lund University with hands-on experience building, marketing and selling digital businesses." />
+  <meta name="description" content="Meet the founder behind Legal AI Discovery and learn how legal education, digital business experience and law-firm-specific research shape the AI Visibility Assessment." />
   <link rel="canonical" href="https://legalaidiscovery.com/about/" />
   <link rel="stylesheet" href="/style.css" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="About Legal AI Discovery" />
-  <meta property="og:description" content="The person, experience and approach behind Legal AI Discovery." />
+  <meta property="og:description" content="The person, experience and focused approach behind Legal AI Discovery." />
   <meta property="og:url" content="https://legalaidiscovery.com/about/" />
 
   <style>
-    /* Page-specific design: a more personal, profile-led layout than the homepage. */
+    /* About page: personal and profile-led, while retaining the site's visual language. */
     body.about-page {
       background: #f1f5f9;
     }
@@ -31,7 +31,7 @@
 
     .about-hero {
       display: grid;
-      grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.8fr);
+      grid-template-columns: minmax(0, 1.55fr) minmax(270px, 0.8fr);
       gap: 34px;
       align-items: stretch;
       padding: 42px;
@@ -60,22 +60,22 @@
     }
 
     .about-hero h1 {
-      max-width: 650px;
+      max-width: 680px;
       margin-bottom: 22px;
-      font-size: clamp(2.2rem, 4vw, 3.25rem);
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
       line-height: 1.08;
       letter-spacing: -0.045em;
     }
 
-    .about-hero .about-lead {
-      max-width: 650px;
+    .about-lead {
+      max-width: 680px;
       color: var(--muted);
-      font-size: 1.14rem;
+      font-size: 1.13rem;
       line-height: 1.7;
     }
 
-    .about-hero .about-intro-note {
-      max-width: 620px;
+    .about-intro-note {
+      max-width: 650px;
       margin: 22px 0 0;
       padding-left: 17px;
       border-left: 3px solid #bfdbfe;
@@ -94,7 +94,8 @@
       border-radius: 6px;
     }
 
-    .profile-card-label {
+    .profile-card-label,
+    .operator-card small {
       color: var(--muted);
       font-size: 0.72rem;
       font-weight: 700;
@@ -159,7 +160,7 @@
     }
 
     .section-intro {
-      max-width: 710px;
+      max-width: 730px;
       margin-bottom: 0;
       color: var(--muted);
     }
@@ -172,7 +173,7 @@
     }
 
     .experience-card {
-      min-height: 220px;
+      min-height: 230px;
       padding: 24px;
       background: #f8fafc;
       border: 1px solid var(--border);
@@ -181,16 +182,16 @@
 
     .experience-number {
       display: block;
-      margin-bottom: 23px;
+      margin-bottom: 21px;
       color: #94a3b8;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.07em;
     }
 
     .experience-card h3 {
       margin-bottom: 10px;
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       line-height: 1.3;
     }
 
@@ -205,8 +206,7 @@
       grid-template-columns: 150px minmax(0, 1fr);
       gap: 25px;
       align-items: start;
-      margin-top: 23px;
-      margin-left: 0;
+      margin-top: 22px;
       padding: 23px 25px;
       background: #eff6ff;
       border: 1px solid #bfdbfe;
@@ -226,26 +226,26 @@
       font-size: 0.98rem;
     }
 
-    .law-context {
+    .legal-context-grid {
       display: grid;
       grid-template-columns: 0.85fr 1.15fr;
       gap: 36px;
       align-items: start;
     }
 
-    .law-context-aside {
+    .context-aside {
       padding: 23px;
       background: #f8fafc;
       border: 1px solid var(--border);
       border-radius: 6px;
     }
 
-    .law-context-aside strong {
+    .context-aside strong {
       display: block;
       margin-bottom: 9px;
     }
 
-    .law-context-aside p {
+    .context-aside p {
       margin-bottom: 0;
       color: var(--muted);
       font-size: 0.93rem;
@@ -293,26 +293,26 @@
       font-size: 0.91rem;
     }
 
-    .approach-strip {
+    .operating-principles {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 0;
-      margin-top: 26px;
+      margin-top: 24px;
+      overflow: hidden;
       border: 1px solid var(--border);
       border-radius: 6px;
-      overflow: hidden;
     }
 
-    .approach-step {
+    .principle-card {
       padding: 21px;
       background: #f8fafc;
     }
 
-    .approach-step + .approach-step {
+    .principle-card + .principle-card {
       border-left: 1px solid var(--border);
     }
 
-    .approach-step small {
+    .principle-card small {
       display: block;
       margin-bottom: 8px;
       color: var(--accent);
@@ -322,15 +322,25 @@
       text-transform: uppercase;
     }
 
-    .approach-step strong {
+    .principle-card strong {
       display: block;
       margin-bottom: 6px;
     }
 
-    .approach-step p {
+    .principle-card p {
       margin: 0;
       color: var(--muted);
       font-size: 0.9rem;
+    }
+
+    .sector-note {
+      margin: 22px 0 0;
+      padding: 19px 22px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 6px;
+      color: #1e293b;
+      font-size: 0.96rem;
     }
 
     .scope-grid {
@@ -389,10 +399,6 @@
       color: #cbd5e1;
     }
 
-    .operator-section p {
-      color: #cbd5e1;
-    }
-
     .operator-card {
       padding: 22px;
       background: #1e293b;
@@ -404,10 +410,6 @@
       display: block;
       margin-bottom: 8px;
       color: #cbd5e1;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
     }
 
     .operator-card strong {
@@ -466,10 +468,6 @@
       text-align: center;
     }
 
-    .about-main + footer {
-      margin-top: 0;
-    }
-
     @media (max-width: 800px) {
       .about-main {
         width: min(100% - 28px, 720px);
@@ -507,17 +505,13 @@
         gap: 9px;
       }
 
-      .law-context {
+      .legal-context-grid {
         grid-template-columns: 1fr;
         gap: 22px;
       }
 
       .operator-section {
         grid-template-columns: 1fr;
-      }
-
-      .operator-card {
-        max-width: none;
       }
     }
 
@@ -536,13 +530,13 @@
         font-size: 2.1rem;
       }
 
-      .about-hero .about-lead {
+      .about-lead {
         font-size: 1.02rem;
       }
 
       .experience-grid,
       .scope-grid,
-      .approach-strip {
+      .operating-principles {
         grid-template-columns: 1fr;
       }
 
@@ -554,7 +548,7 @@
         margin-bottom: 13px;
       }
 
-      .approach-step + .approach-step {
+      .principle-card + .principle-card {
         border-left: 0;
         border-top: 1px solid var(--border);
       }
@@ -602,7 +596,7 @@
         "@id": "https://legalaidiscovery.com/about/#webpage",
         "url": "https://legalaidiscovery.com/about/",
         "name": "About Legal AI Discovery",
-        "description": "Learn about the person, experience, approach and business behind Legal AI Discovery.",
+        "description": "Learn about the founder, operating approach and business behind Legal AI Discovery.",
         "isPartOf": {
           "@id": "https://legalaidiscovery.com/#website"
         },
@@ -635,37 +629,37 @@
   <main class="about-main">
     <section class="about-hero" aria-labelledby="page-title">
       <div>
-        <div class="about-kicker">About the operator</div>
-        <h1 id="page-title">Legal education. Digital business experience.</h1>
+        <div class="about-kicker">About Legal AI Discovery</div>
+        <h1 id="page-title">Built on legal understanding and practical digital business experience.</h1>
         <p class="about-lead">
-          Legal AI Discovery brings together two fields that are rarely combined in a focused service for law firms: a legal academic background and practical experience building, marketing and selling digital businesses.
+          Legal AI Discovery is a founder-led service focused on how law firms are discovered, understood and represented across AI-powered search. It brings together legal education from Lund University with first-hand experience creating, operating, marketing and selling digital businesses.
         </p>
         <p class="about-intro-note">
-          The purpose is to examine how law firms are discovered and described across AI-powered search, then turn the findings into clear improvements grounded in the firm's actual legal practice.
+          The aim is straightforward: investigate how AI systems interpret a firm's public information, identify what matters, and turn the findings into clear improvements a law firm can act on.
         </p>
       </div>
 
-      <aside class="profile-card" aria-label="At a glance">
+      <aside class="profile-card" aria-label="About the person behind the service">
         <div>
-          <div class="profile-card-label">At a glance</div>
-          <div class="profile-card-title">A founder-led specialist service</div>
+          <div class="profile-card-label">The service at a glance</div>
+          <div class="profile-card-title">A founder-led, specialist assessment service</div>
         </div>
         <div>
           <div class="profile-fact">
-            <strong>Legal education</strong>
-            <span>Lund University, Sweden</span>
+            <strong>Legal background</strong>
+            <span>Legal education at Lund University, Sweden</span>
           </div>
           <div class="profile-fact">
-            <strong>Digital business</strong>
-            <span>Building, operating, marketing and selling digital businesses</span>
+            <strong>Digital business experience</strong>
+            <span>Created, operated, marketed and sold digital businesses</span>
           </div>
           <div class="profile-fact">
-            <strong>Assessment delivery</strong>
+            <strong>How assessments are delivered</strong>
             <span>Personally reviewed, written and asynchronous</span>
           </div>
           <div class="profile-fact">
             <strong>Business operator</strong>
-            <span>Registered company in Romania, European Union</span>
+            <span>Company registered in Romania, European Union</span>
           </div>
         </div>
       </aside>
@@ -675,9 +669,9 @@
       <div class="about-section-heading">
         <div class="section-index">01 / Background</div>
         <div>
-          <h2 id="background-title">Two areas of experience. One practical perspective.</h2>
+          <h2 id="background-title">Two complementary perspectives</h2>
           <p class="section-intro">
-            The work is shaped by an understanding of legal services and first-hand experience of how businesses build their presence in the digital environment.
+            The work combines an understanding of legal services with practical experience of building and positioning businesses in the digital environment. These are different disciplines, but both are relevant to how a law firm is presented and found online.
           </p>
         </div>
       </div>
@@ -687,62 +681,62 @@
           <span class="experience-number">01 — LEGAL EDUCATION</span>
           <h3>Understanding the legal context</h3>
           <p>
-            My legal education is from Lund University in Sweden. It provides an academic grounding in legal concepts, professional roles, practice areas and the distinctions that matter when describing legal services.
+            My legal education is from Lund University in Sweden. It provides an academic grounding in legal concepts, professional roles, practice areas and the distinctions that matter when describing legal services. This background informs the way law firms, their practitioners and their services are examined.
           </p>
         </article>
 
         <article class="experience-card">
-          <span class="experience-number">02 — DIGITAL BUSINESS</span>
-          <h3>Building and growing digital businesses</h3>
+          <span class="experience-number">02 — DIGITAL ENTREPRENEURSHIP</span>
+          <h3>Building, marketing and selling digital businesses</h3>
           <p>
-            I have created, operated and sold digital businesses, while also taking direct responsibility for their digital marketing and online positioning. This has involved presenting services clearly, reaching potential customers and developing a business's presence across digital channels.
+            I have created, operated and sold digital businesses, while taking direct responsibility for their digital marketing and online positioning. That experience includes defining an offer, communicating it clearly, reaching potential customers and developing a business's presence across digital channels.
           </p>
         </article>
       </div>
 
       <div class="intersection-band">
-        <strong>Where they meet</strong>
+        <strong>How the experience comes together</strong>
         <p>
-          Legal AI Discovery applies both perspectives to one specific problem: whether AI systems can find, understand and accurately describe a law firm's services, expertise and professional identity — and what the firm can practically improve.
+          Legal knowledge helps assess what a law firm actually does and how its professional identity should be described. Digital business experience brings a practical perspective on how that information is communicated, discovered and turned into a clear market position. Legal AI Discovery applies both perspectives to the same assessment.
         </p>
       </div>
     </section>
 
-    <section class="about-section" aria-labelledby="specialisation-title">
+    <section class="about-section" aria-labelledby="law-firms-title">
       <div class="about-section-heading">
-        <div class="section-index">02 / Specialisation</div>
+        <div class="section-index">02 / Industry focus</div>
         <div>
-          <h2 id="specialisation-title">Why law firms require a specialised assessment</h2>
+          <h2 id="law-firms-title">Why a dedicated service for law firms?</h2>
           <p class="section-intro">
-            Legal practices have information needs and professional distinctions that a general business visibility review may overlook.
+            A law firm is not simply another local service business. Its public identity depends on specific legal, professional and jurisdictional information that needs to be understood in context.
           </p>
         </div>
       </div>
 
-      <div class="law-context">
-        <div class="law-context-aside">
-          <strong>A law firm is more than a list of services.</strong>
+      <div class="legal-context-grid">
+        <div class="context-aside">
+          <strong>Understanding the firm means understanding more than its practice-area labels.</strong>
           <p>
-            Its public identity is shaped by the relationship between its practice areas, matter types, practitioners, professional status, client groups and jurisdictions.
+            A firm's public representation connects its legal services, matter types, practitioners, professional credentials, client groups and jurisdictions. The assessment looks at how clearly and consistently those elements are communicated.
           </p>
         </div>
 
         <ul class="about-points">
           <li>
             <span class="point-mark">✓</span>
-            <span><strong>Practice areas and matters</strong>Whether the firm's actual legal services and specialist work are clearly distinguished.</span>
+            <span><strong>Practice areas and legal matters</strong>Whether the firm's services and actual specialist work are clearly distinguished.</span>
           </li>
           <li>
             <span class="point-mark">✓</span>
-            <span><strong>Practitioner identity</strong>Whether roles, titles, qualifications and firm relationships are represented accurately.</span>
+            <span><strong>Practitioner identity</strong>Whether roles, titles, qualifications and relationships with the firm are represented accurately.</span>
           </li>
           <li>
             <span class="point-mark">✓</span>
-            <span><strong>Jurisdiction and professional context</strong>Whether descriptions reflect the relevant legal market, professional terminology and public registers.</span>
+            <span><strong>Jurisdictional context</strong>Whether descriptions reflect the relevant legal market, professional terminology and public registers.</span>
           </li>
           <li>
             <span class="point-mark">✓</span>
-            <span><strong>Client needs</strong>Whether the information helps AI systems connect a potential client's legal question with the firm's actual services.</span>
+            <span><strong>Client needs and matter types</strong>Whether a potential client's legal question can be connected to the services the firm actually provides.</span>
           </li>
         </ul>
       </div>
@@ -750,45 +744,45 @@
 
     <section class="about-section" aria-labelledby="approach-title">
       <div class="about-section-heading">
-        <div class="section-index">03 / Approach</div>
+        <div class="section-index">03 / Operating approach</div>
         <div>
-          <h2 id="approach-title">Focused investigation. Human-reviewed findings.</h2>
+          <h2 id="approach-title">A repeatable process. Research specific to the profession.</h2>
           <p class="section-intro">
-            The assessment is designed to answer three practical questions, without overwhelming the firm with dashboards or metrics that do not lead to action.
+            A well-defined process makes an assessment consistent and efficient. But the substance should never be a generic checklist with an industry name swapped in.
           </p>
         </div>
       </div>
 
-      <div class="approach-strip">
-        <div class="approach-step">
-          <small>Question 01</small>
-          <strong>Are you recommended?</strong>
-          <p>Relevant AI responses are examined to see when the firm appears, how it is positioned and which competitors are surfaced.</p>
+      <div class="operating-principles">
+        <div class="principle-card">
+          <small>Consistent process</small>
+          <strong>A clear sequence of work</strong>
+          <p>Each assessment follows a defined process for collecting information, testing AI responses, reviewing evidence and preparing recommendations.</p>
         </div>
-        <div class="approach-step">
-          <small>Question 02</small>
-          <strong>Are you understood?</strong>
-          <p>The firm's public information is reviewed for accuracy, consistency and clarity across practice areas and practitioner details.</p>
+        <div class="principle-card">
+          <small>Specific research</small>
+          <strong>Built around the profession</strong>
+          <p>The terminology, services, professional roles, trusted sources and client questions are selected for the legal sector and relevant jurisdiction.</p>
         </div>
-        <div class="approach-step">
-          <small>Question 03</small>
-          <strong>What should improve?</strong>
-          <p>Relevant website, external-source and technical findings are translated into a short, prioritised action plan.</p>
+        <div class="principle-card">
+          <small>Human review</small>
+          <strong>Evidence before conclusions</strong>
+          <p>Tools can support collection and analysis, but material findings are reviewed before they are presented to the client.</p>
         </div>
       </div>
 
-      <p style="margin: 22px 0 0; color: var(--muted); font-size: 0.94rem;">
-        Software and AI tools may support information collection and analysis. Findings are reviewed before they are included in the assessment. The aim is to present the evidence that matters and explain it in language that law firm decision-makers and their web developers can use.
+      <p class="sector-note">
+        This approach is designed to make specialist assessments repeatable without making them interchangeable. For Legal AI Discovery, the research is specific to law firms: their practice areas, legal matters, professional identities, jurisdictional context and relevant external sources.
       </p>
     </section>
 
     <section class="about-section" aria-labelledby="scope-title">
       <div class="about-section-heading">
-        <div class="section-index">04 / Scope</div>
+        <div class="section-index">04 / Scope and limitations</div>
         <div>
-          <h2 id="scope-title">Clear about what the service does — and does not do</h2>
+          <h2 id="scope-title">Clear about what the assessment does — and does not do</h2>
           <p class="section-intro">
-            The service has a defined scope. It is designed to assess public online representation, not to replace legal or regulatory advice.
+            The service assesses a law firm's public online representation and selected AI responses. It is not a legal opinion, a regulatory review or a promise of future AI recommendations.
           </p>
         </div>
       </div>
@@ -798,8 +792,8 @@
           <h3>What Legal AI Discovery does</h3>
           <ul>
             <li>Assesses how selected AI systems represent a law firm's public information.</li>
-            <li>Reviews the firm's own website and relevant external sources.</li>
-            <li>Identifies observed inaccuracies and practical improvement opportunities.</li>
+            <li>Reviews the firm's website and relevant external sources.</li>
+            <li>Identifies observed inaccuracies, inconsistencies and practical improvement opportunities.</li>
             <li>Provides written findings and implementation-oriented recommendations.</li>
           </ul>
         </div>
@@ -808,20 +802,20 @@
           <ul>
             <li>Provide legal advice, legal representation or regulatory certification.</li>
             <li>Guarantee rankings, citations or recommendations from AI systems.</li>
-            <li>Provide legal technology for contract review or legal research.</li>
+            <li>Provide software for contract review or legal research.</li>
             <li>Replace a firm's legal, compliance or professional-conduct review.</li>
           </ul>
         </div>
       </div>
       <p style="margin: 18px 0 0; color: var(--muted); font-size: 0.86rem;">
-        Findings are based on publicly available information and AI responses observed at the time of testing. AI systems, their outputs and their sources can change.
+        Findings are based on publicly available information and AI responses observed during the assessment period. AI systems, their outputs and their sources can change.
       </p>
     </section>
 
     <section class="about-section operator-section" aria-labelledby="operator-title">
       <div>
         <div class="about-section-heading" style="margin-bottom: 0;">
-          <div class="section-index">05 / Operator</div>
+          <div class="section-index">05 / Business operator</div>
           <div>
             <h2 id="operator-title">A clearly identified business behind the service</h2>
             <p class="section-intro">
