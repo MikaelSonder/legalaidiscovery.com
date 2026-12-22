@@ -6,564 +6,237 @@
   <meta name="theme-color" content="#f1f5f9" />
 
   <title>About | Legal AI Discovery</title>
-  <meta name="description" content="Meet the founder behind Legal AI Discovery and learn how legal education, digital business experience and law-firm-specific research shape the AI Visibility Assessment." />
+  <meta name="description" content="Learn who is behind Legal AI Discovery and how legal education and digital business experience shape its AI visibility assessments for law firms." />
   <link rel="canonical" href="https://legalaidiscovery.com/about/" />
   <link rel="stylesheet" href="/style.css" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="About Legal AI Discovery" />
-  <meta property="og:description" content="The person, experience and focused approach behind Legal AI Discovery." />
+  <meta property="og:description" content="The person and experience behind Legal AI Discovery." />
   <meta property="og:url" content="https://legalaidiscovery.com/about/" />
 
   <style>
-    /* About page: personal and profile-led, while retaining the site's visual language. */
     body.about-page {
       background: #f1f5f9;
     }
 
     .about-main {
-      width: min(1080px, calc(100% - 40px));
+      max-width: 980px;
       margin: 34px auto 54px;
-      padding: 0;
-      background: transparent;
-      border: 0;
+      padding: 0 24px;
+    }
+
+    .about-panel {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 34px 38px;
+      margin-bottom: 16px;
     }
 
     .about-hero {
       display: grid;
-      grid-template-columns: minmax(0, 1.55fr) minmax(270px, 0.8fr);
-      gap: 34px;
-      align-items: stretch;
-      padding: 42px;
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-    }
-
-    .about-kicker {
-      display: flex;
+      grid-template-columns: minmax(0, 1fr) 265px;
+      gap: 30px;
       align-items: center;
-      gap: 10px;
-      margin-bottom: 22px;
-      color: var(--accent);
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
     }
 
-    .about-kicker::before {
-      content: "";
-      width: 28px;
-      height: 2px;
-      background: var(--accent);
+    .about-eyebrow {
+      margin-bottom: 14px;
+      color: var(--accent);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
     }
 
     .about-hero h1 {
-      max-width: 680px;
-      margin-bottom: 22px;
-      font-size: clamp(2.2rem, 4vw, 3.2rem);
-      line-height: 1.08;
-      letter-spacing: -0.045em;
+      max-width: 640px;
+      margin-bottom: 16px;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      line-height: 1.12;
+      letter-spacing: -.04em;
     }
 
     .about-lead {
-      max-width: 680px;
-      color: var(--muted);
-      font-size: 1.13rem;
-      line-height: 1.7;
-    }
-
-    .about-intro-note {
       max-width: 650px;
-      margin: 22px 0 0;
-      padding-left: 17px;
-      border-left: 3px solid #bfdbfe;
-      color: var(--text);
-      font-size: 0.98rem;
-    }
-
-    .profile-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 25px;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--accent);
-      border-radius: 6px;
-    }
-
-    .profile-card-label,
-    .operator-card small {
+      margin: 0;
       color: var(--muted);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .profile-card-title {
-      margin: 11px 0 21px;
-      font-size: 1.35rem;
-      line-height: 1.25;
-      letter-spacing: -0.025em;
-    }
-
-    .profile-fact {
-      padding: 13px 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .profile-fact strong {
-      display: block;
-      margin-bottom: 3px;
-      font-size: 0.9rem;
-    }
-
-    .profile-fact span {
-      display: block;
-      color: var(--muted);
-      font-size: 0.86rem;
-      line-height: 1.5;
-    }
-
-    .about-section {
-      margin-top: 18px;
-      padding: 38px 42px;
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-    }
-
-    .about-section-heading {
-      display: grid;
-      grid-template-columns: 150px minmax(0, 1fr);
-      gap: 25px;
-      margin-bottom: 25px;
-    }
-
-    .section-index {
-      padding-top: 5px;
-      color: #64748b;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .about-section h2 {
-      margin-bottom: 10px;
-      font-size: 1.65rem;
-      line-height: 1.2;
-      letter-spacing: -0.035em;
-    }
-
-    .section-intro {
-      max-width: 730px;
-      margin-bottom: 0;
-      color: var(--muted);
-    }
-
-    .experience-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      margin-left: 175px;
-    }
-
-    .experience-card {
-      min-height: 230px;
-      padding: 24px;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-    }
-
-    .experience-number {
-      display: block;
-      margin-bottom: 21px;
-      color: #94a3b8;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.07em;
-    }
-
-    .experience-card h3 {
-      margin-bottom: 10px;
       font-size: 1.08rem;
-      line-height: 1.3;
     }
 
-    .experience-card p {
-      margin-bottom: 0;
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-
-    .intersection-band {
-      display: grid;
-      grid-template-columns: 150px minmax(0, 1fr);
-      gap: 25px;
-      align-items: start;
-      margin-top: 22px;
-      padding: 23px 25px;
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
+    .about-profile {
+      padding: 22px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
       border-radius: 6px;
     }
 
-    .intersection-band strong {
-      color: var(--accent);
-      font-size: 0.76rem;
-      letter-spacing: 0.07em;
+    .about-profile small,
+    .about-label {
+      color: var(--muted);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .07em;
       text-transform: uppercase;
     }
 
-    .intersection-band p {
-      margin: 0;
-      color: #1e293b;
-      font-size: 0.98rem;
-    }
-
-    .legal-context-grid {
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 36px;
-      align-items: start;
-    }
-
-    .context-aside {
-      padding: 23px;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-    }
-
-    .context-aside strong {
+    .about-profile strong {
       display: block;
-      margin-bottom: 9px;
+      margin: 7px 0 14px;
+      font-size: 1.12rem;
     }
 
-    .context-aside p {
+    .about-profile p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .about-panel h2 {
+      margin-bottom: 12px;
+      font-size: 1.45rem;
+      letter-spacing: -.025em;
+    }
+
+    .about-panel p:last-child {
       margin-bottom: 0;
-      color: var(--muted);
-      font-size: 0.93rem;
     }
 
-    .about-points {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .about-points li {
+    .about-background {
       display: grid;
-      grid-template-columns: 25px minmax(0, 1fr);
-      gap: 10px;
-      margin: 0;
-      padding: 0 0 15px;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
     }
 
-    .about-points li:last-child {
-      padding-bottom: 0;
-    }
-
-    .point-mark {
-      display: inline-flex;
-      width: 21px;
-      height: 21px;
-      align-items: center;
-      justify-content: center;
-      border-radius: 50%;
-      background: #dbeafe;
-      color: var(--accent);
-      font-size: 0.75rem;
-      font-weight: 800;
-    }
-
-    .about-points strong {
-      display: block;
-      margin-bottom: 2px;
-      font-size: 0.94rem;
-    }
-
-    .about-points span:last-child {
-      color: var(--muted);
-      font-size: 0.91rem;
-    }
-
-    .operating-principles {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 0;
-      margin-top: 24px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-    }
-
-    .principle-card {
-      padding: 21px;
-      background: #f8fafc;
-    }
-
-    .principle-card + .principle-card {
+    .about-background article + article {
+      padding-left: 24px;
       border-left: 1px solid var(--border);
     }
 
-    .principle-card small {
-      display: block;
-      margin-bottom: 8px;
-      color: var(--accent);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
+    .about-background h3 {
+      margin: 8px 0;
+      font-size: 1.03rem;
     }
 
-    .principle-card strong {
-      display: block;
-      margin-bottom: 6px;
-    }
-
-    .principle-card p {
-      margin: 0;
+    .about-background p,
+    .about-copy {
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: .95rem;
     }
 
-    .sector-note {
-      margin: 22px 0 0;
-      padding: 19px 22px;
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      border-radius: 6px;
-      color: #1e293b;
-      font-size: 0.96rem;
-    }
-
-    .scope-grid {
+    .about-operator {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      margin-top: 22px;
-    }
-
-    .scope-card {
-      padding: 23px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-    }
-
-    .scope-card.positive {
-      background: #f8fafc;
-    }
-
-    .scope-card.limits {
-      background: #fff;
-    }
-
-    .scope-card h3 {
-      margin-bottom: 11px;
-      font-size: 1.02rem;
-    }
-
-    .scope-card ul {
-      margin: 0 0 0 18px;
-    }
-
-    .scope-card li {
-      margin-bottom: 7px;
-      padding-left: 2px;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .operator-section {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 300px;
-      gap: 32px;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
       align-items: center;
       background: #0f172a;
       border-color: #0f172a;
       color: #fff;
     }
 
-    .operator-section h2 {
+    .about-operator h2 {
       color: #fff;
     }
 
-    .operator-section .section-index,
-    .operator-section .section-intro {
+    .about-operator p {
+      max-width: 580px;
+      margin: 0;
       color: #cbd5e1;
+      font-size: .94rem;
     }
 
-    .operator-card {
-      padding: 22px;
+    .about-contact {
+      min-width: 220px;
+      padding: 18px 20px;
       background: #1e293b;
       border: 1px solid #334155;
       border-radius: 6px;
     }
 
-    .operator-card small {
-      display: block;
-      margin-bottom: 8px;
-      color: #cbd5e1;
-    }
-
-    .operator-card strong {
+    .about-contact small {
       display: block;
       margin-bottom: 7px;
-      color: #fff;
-      font-size: 1.08rem;
-    }
-
-    .operator-card span {
       color: #cbd5e1;
-      font-size: 0.9rem;
-      line-height: 1.55;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .07em;
+      text-transform: uppercase;
     }
 
-    .operator-card a {
-      display: inline-block;
-      margin-top: 14px;
+    .about-contact a {
       color: #bfdbfe;
       font-weight: 600;
       text-decoration: none;
     }
 
-    .operator-card a:hover {
+    .about-contact a:hover {
       text-decoration: underline;
     }
 
-    .about-footer-cta {
+    .about-cta {
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 24px;
-      margin-top: 18px;
-      padding: 30px 34px;
-      background: var(--paper);
+      align-items: center;
+      gap: 20px;
+      padding: 24px 30px;
+      background: #fff;
       border: 1px solid var(--border);
       border-radius: 8px;
     }
 
-    .about-footer-cta h2 {
-      margin-bottom: 6px;
-      font-size: 1.35rem;
+    .about-cta h2 {
+      margin-bottom: 4px;
+      font-size: 1.2rem;
     }
 
-    .about-footer-cta p {
+    .about-cta p {
       margin: 0;
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: .92rem;
     }
 
-    .about-footer-cta .btn-wrap {
-      flex: 0 0 auto;
-    }
-
-    .about-footer-cta .btn-sub {
-      text-align: center;
-    }
-
-    @media (max-width: 800px) {
-      .about-main {
-        width: min(100% - 28px, 720px);
-        margin-top: 18px;
-      }
-
-      .about-hero {
-        grid-template-columns: 1fr;
-        padding: 30px;
-      }
-
-      .profile-card {
-        display: block;
-      }
-
-      .profile-card-title {
-        margin-bottom: 13px;
-      }
-
-      .about-section {
-        padding: 30px;
-      }
-
-      .about-section-heading {
-        grid-template-columns: 1fr;
-        gap: 8px;
-      }
-
-      .experience-grid {
-        margin-left: 0;
-      }
-
-      .intersection-band {
-        grid-template-columns: 1fr;
-        gap: 9px;
-      }
-
-      .legal-context-grid {
-        grid-template-columns: 1fr;
-        gap: 22px;
-      }
-
-      .operator-section {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .about-main {
-        width: calc(100% - 20px);
-        margin: 10px auto 30px;
-      }
-
+    @media (max-width: 760px) {
       .about-hero,
-      .about-section {
-        padding: 23px 20px;
-      }
-
-      .about-hero h1 {
-        font-size: 2.1rem;
-      }
-
-      .about-lead {
-        font-size: 1.02rem;
-      }
-
-      .experience-grid,
-      .scope-grid,
-      .operating-principles {
+      .about-operator {
         grid-template-columns: 1fr;
       }
 
-      .experience-card {
-        min-height: 0;
+      .about-profile {
+        max-width: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .about-main {
+        margin: 16px auto 32px;
+        padding: 0 14px;
       }
 
-      .experience-number {
-        margin-bottom: 13px;
+      .about-panel {
+        padding: 25px 21px;
       }
 
-      .principle-card + .principle-card {
+      .about-background {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .about-background article + article {
+        padding: 18px 0 0;
         border-left: 0;
         border-top: 1px solid var(--border);
       }
 
-      .about-footer-cta {
+      .about-cta {
         display: block;
-        padding: 24px 20px;
+        padding: 23px 21px;
       }
 
-      .about-footer-cta .btn-wrap {
-        margin-top: 20px;
-      }
-
-      .about-footer-cta .btn {
-        width: 100%;
+      .about-cta .btn {
+        display: block;
+        margin-top: 17px;
         text-align: center;
       }
     }
@@ -579,16 +252,14 @@
         "name": "Legal AI Discovery",
         "url": "https://legalaidiscovery.com/",
         "email": "contact@legalaidiscovery.com",
-        "description": "A founder-led service providing focused AI visibility assessments for specialist and boutique law firms."
+        "description": "A founder-led service providing AI visibility assessments for specialist and boutique law firms."
       },
       {
         "@type": "WebSite",
         "@id": "https://legalaidiscovery.com/#website",
         "url": "https://legalaidiscovery.com/",
         "name": "Legal AI Discovery",
-        "publisher": {
-          "@id": "https://legalaidiscovery.com/#organization"
-        },
+        "publisher": { "@id": "https://legalaidiscovery.com/#organization" },
         "inLanguage": "en"
       },
       {
@@ -596,16 +267,8 @@
         "@id": "https://legalaidiscovery.com/about/#webpage",
         "url": "https://legalaidiscovery.com/about/",
         "name": "About Legal AI Discovery",
-        "description": "Learn about the founder, operating approach and business behind Legal AI Discovery.",
-        "isPartOf": {
-          "@id": "https://legalaidiscovery.com/#website"
-        },
-        "about": {
-          "@id": "https://legalaidiscovery.com/#organization"
-        },
-        "mainEntity": {
-          "@id": "https://legalaidiscovery.com/#organization"
-        },
+        "isPartOf": { "@id": "https://legalaidiscovery.com/#website" },
+        "about": { "@id": "https://legalaidiscovery.com/#organization" },
         "inLanguage": "en"
       }
     ]
@@ -627,220 +290,65 @@
   </header>
 
   <main class="about-main">
-    <section class="about-hero" aria-labelledby="page-title">
+    <section class="about-panel about-hero" aria-labelledby="page-title">
       <div>
-        <div class="about-kicker">About Legal AI Discovery</div>
-        <h1 id="page-title">Built on legal understanding and practical digital business experience.</h1>
+        <div class="about-eyebrow">About Legal AI Discovery</div>
+        <h1>Legal understanding. Digital business experience.</h1>
         <p class="about-lead">
-          Legal AI Discovery is a founder-led service focused on how law firms are discovered, understood and represented across AI-powered search. It brings together legal education from Lund University with first-hand experience creating, operating, marketing and selling digital businesses.
-        </p>
-        <p class="about-intro-note">
-          The aim is straightforward: investigate how AI systems interpret a firm's public information, identify what matters, and turn the findings into clear improvements a law firm can act on.
+          Legal AI Discovery is a founder-led service examining how AI systems discover, describe and recommend law firms. It combines legal education from Lund University with practical experience building, marketing and selling digital businesses.
         </p>
       </div>
-
-      <aside class="profile-card" aria-label="About the person behind the service">
-        <div>
-          <div class="profile-card-label">The service at a glance</div>
-          <div class="profile-card-title">A founder-led, specialist assessment service</div>
-        </div>
-        <div>
-          <div class="profile-fact">
-            <strong>Legal background</strong>
-            <span>Legal education at Lund University, Sweden</span>
-          </div>
-          <div class="profile-fact">
-            <strong>Digital business experience</strong>
-            <span>Created, operated, marketed and sold digital businesses</span>
-          </div>
-          <div class="profile-fact">
-            <strong>How assessments are delivered</strong>
-            <span>Personally reviewed, written and asynchronous</span>
-          </div>
-          <div class="profile-fact">
-            <strong>Business operator</strong>
-            <span>Company registered in Romania, European Union</span>
-          </div>
-        </div>
+      <aside class="about-profile">
+        <small>Behind the service</small>
+        <strong>A specialist assessment, personally reviewed</strong>
+        <p>Legal education · Digital entrepreneurship · Law-firm-specific research</p>
       </aside>
     </section>
 
-    <section class="about-section" aria-labelledby="background-title">
-      <div class="about-section-heading">
-        <div class="section-index">01 / Background</div>
-        <div>
-          <h2 id="background-title">Two complementary perspectives</h2>
-          <p class="section-intro">
-            The work combines an understanding of legal services with practical experience of building and positioning businesses in the digital environment. These are different disciplines, but both are relevant to how a law firm is presented and found online.
-          </p>
-        </div>
-      </div>
-
-      <div class="experience-grid">
-        <article class="experience-card">
-          <span class="experience-number">01 — LEGAL EDUCATION</span>
+    <section class="about-panel" aria-labelledby="background-title">
+      <h2 id="background-title">Two perspectives, one focused service</h2>
+      <div class="about-background">
+        <article>
+          <div class="about-label">Legal education</div>
           <h3>Understanding the legal context</h3>
-          <p>
-            My legal education is from Lund University in Sweden. It provides an academic grounding in legal concepts, professional roles, practice areas and the distinctions that matter when describing legal services. This background informs the way law firms, their practitioners and their services are examined.
-          </p>
+          <p>My legal education is from Lund University in Sweden. It provides an academic grounding for understanding legal services, practice areas, professional roles and jurisdiction-specific distinctions.</p>
         </article>
-
-        <article class="experience-card">
-          <span class="experience-number">02 — DIGITAL ENTREPRENEURSHIP</span>
-          <h3>Building, marketing and selling digital businesses</h3>
-          <p>
-            I have created, operated and sold digital businesses, while taking direct responsibility for their digital marketing and online positioning. That experience includes defining an offer, communicating it clearly, reaching potential customers and developing a business's presence across digital channels.
-          </p>
+        <article>
+          <div class="about-label">Digital entrepreneurship</div>
+          <h3>Building and positioning businesses</h3>
+          <p>I have created, operated and sold digital businesses, taking direct responsibility for their digital marketing and online positioning. That means practical experience turning a business and its services into a clear offer that customers can find and understand.</p>
         </article>
-      </div>
-
-      <div class="intersection-band">
-        <strong>How the experience comes together</strong>
-        <p>
-          Legal knowledge helps assess what a law firm actually does and how its professional identity should be described. Digital business experience brings a practical perspective on how that information is communicated, discovered and turned into a clear market position. Legal AI Discovery applies both perspectives to the same assessment.
-        </p>
       </div>
     </section>
 
-    <section class="about-section" aria-labelledby="law-firms-title">
-      <div class="about-section-heading">
-        <div class="section-index">02 / Industry focus</div>
-        <div>
-          <h2 id="law-firms-title">Why a dedicated service for law firms?</h2>
-          <p class="section-intro">
-            A law firm is not simply another local service business. Its public identity depends on specific legal, professional and jurisdictional information that needs to be understood in context.
-          </p>
-        </div>
-      </div>
-
-      <div class="legal-context-grid">
-        <div class="context-aside">
-          <strong>Understanding the firm means understanding more than its practice-area labels.</strong>
-          <p>
-            A firm's public representation connects its legal services, matter types, practitioners, professional credentials, client groups and jurisdictions. The assessment looks at how clearly and consistently those elements are communicated.
-          </p>
-        </div>
-
-        <ul class="about-points">
-          <li>
-            <span class="point-mark">✓</span>
-            <span><strong>Practice areas and legal matters</strong>Whether the firm's services and actual specialist work are clearly distinguished.</span>
-          </li>
-          <li>
-            <span class="point-mark">✓</span>
-            <span><strong>Practitioner identity</strong>Whether roles, titles, qualifications and relationships with the firm are represented accurately.</span>
-          </li>
-          <li>
-            <span class="point-mark">✓</span>
-            <span><strong>Jurisdictional context</strong>Whether descriptions reflect the relevant legal market, professional terminology and public registers.</span>
-          </li>
-          <li>
-            <span class="point-mark">✓</span>
-            <span><strong>Client needs and matter types</strong>Whether a potential client's legal question can be connected to the services the firm actually provides.</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="about-section" aria-labelledby="approach-title">
-      <div class="about-section-heading">
-        <div class="section-index">03 / Operating approach</div>
-        <div>
-          <h2 id="approach-title">A repeatable process. Research specific to the profession.</h2>
-          <p class="section-intro">
-            A well-defined process makes an assessment consistent and efficient. But the substance should never be a generic checklist with an industry name swapped in.
-          </p>
-        </div>
-      </div>
-
-      <div class="operating-principles">
-        <div class="principle-card">
-          <small>Consistent process</small>
-          <strong>A clear sequence of work</strong>
-          <p>Each assessment follows a defined process for collecting information, testing AI responses, reviewing evidence and preparing recommendations.</p>
-        </div>
-        <div class="principle-card">
-          <small>Specific research</small>
-          <strong>Built around the profession</strong>
-          <p>The terminology, services, professional roles, trusted sources and client questions are selected for the legal sector and relevant jurisdiction.</p>
-        </div>
-        <div class="principle-card">
-          <small>Human review</small>
-          <strong>Evidence before conclusions</strong>
-          <p>Tools can support collection and analysis, but material findings are reviewed before they are presented to the client.</p>
-        </div>
-      </div>
-
-      <p class="sector-note">
-        This approach is designed to make specialist assessments repeatable without making them interchangeable. For Legal AI Discovery, the research is specific to law firms: their practice areas, legal matters, professional identities, jurisdictional context and relevant external sources.
+    <section class="about-panel" aria-labelledby="approach-title">
+      <h2 id="approach-title">Specialised by profession, not copied from a template</h2>
+      <p class="about-copy">
+        The operating process is designed to be consistent and efficient. The research is specific to the profession. For law firms, that means examining practice areas, legal matters, practitioner roles, jurisdictions and relevant professional sources—not applying a generic marketing checklist.
+      </p>
+      <p class="about-copy">
+        The assessment uses tools to support research and analysis, with material findings reviewed before they are reported. It is an assessment of public information and observed AI responses, not legal advice, regulatory certification or a guarantee of AI recommendations.
       </p>
     </section>
 
-    <section class="about-section" aria-labelledby="scope-title">
-      <div class="about-section-heading">
-        <div class="section-index">04 / Scope and limitations</div>
-        <div>
-          <h2 id="scope-title">Clear about what the assessment does — and does not do</h2>
-          <p class="section-intro">
-            The service assesses a law firm's public online representation and selected AI responses. It is not a legal opinion, a regulatory review or a promise of future AI recommendations.
-          </p>
-        </div>
-      </div>
-
-      <div class="scope-grid">
-        <div class="scope-card positive">
-          <h3>What Legal AI Discovery does</h3>
-          <ul>
-            <li>Assesses how selected AI systems represent a law firm's public information.</li>
-            <li>Reviews the firm's website and relevant external sources.</li>
-            <li>Identifies observed inaccuracies, inconsistencies and practical improvement opportunities.</li>
-            <li>Provides written findings and implementation-oriented recommendations.</li>
-          </ul>
-        </div>
-        <div class="scope-card limits">
-          <h3>What Legal AI Discovery does not do</h3>
-          <ul>
-            <li>Provide legal advice, legal representation or regulatory certification.</li>
-            <li>Guarantee rankings, citations or recommendations from AI systems.</li>
-            <li>Provide software for contract review or legal research.</li>
-            <li>Replace a firm's legal, compliance or professional-conduct review.</li>
-          </ul>
-        </div>
-      </div>
-      <p style="margin: 18px 0 0; color: var(--muted); font-size: 0.86rem;">
-        Findings are based on publicly available information and AI responses observed during the assessment period. AI systems, their outputs and their sources can change.
-      </p>
-    </section>
-
-    <section class="about-section operator-section" aria-labelledby="operator-title">
+    <section class="about-panel about-operator" aria-labelledby="operator-title">
       <div>
-        <div class="about-section-heading" style="margin-bottom: 0;">
-          <div class="section-index">05 / Business operator</div>
-          <div>
-            <h2 id="operator-title">A clearly identified business behind the service</h2>
-            <p class="section-intro">
-              Legal AI Discovery is operated by a company registered in Romania, within the European Union. The service is delivered remotely, and client communication is handled in writing.
-            </p>
-          </div>
-        </div>
+        <div class="about-label" style="color:#cbd5e1;">Business operator</div>
+        <h2 id="operator-title">A real business behind the service</h2>
+        <p>Legal AI Discovery is operated by a company registered in Romania, within the European Union. Client communication and service delivery are handled remotely and in writing.</p>
       </div>
-      <aside class="operator-card">
+      <aside class="about-contact">
         <small>General enquiries</small>
-        <strong>Legal AI Discovery</strong>
-        <span>Romania<br />European Union</span>
         <a href="mailto:contact@legalaidiscovery.com">contact@legalaidiscovery.com</a>
       </aside>
     </section>
 
-    <section class="about-footer-cta" aria-labelledby="audit-cta-title">
+    <section class="about-cta" aria-labelledby="audit-cta-title">
       <div>
-        <h2 id="audit-cta-title">Learn more about the assessment</h2>
-        <p>See what the Law Firm AI Visibility Audit examines and what you receive.</p>
+        <h2 id="audit-cta-title">Interested in the assessment?</h2>
+        <p>See what the Law Firm AI Visibility Audit examines.</p>
       </div>
-      <div class="btn-wrap">
-        <a href="/" class="btn">Explore the Audit →</a>
-        <span class="btn-sub">Fixed scope · One-time fee · No retainer</span>
-      </div>
+      <a href="/" class="btn">Explore the Audit →</a>
     </section>
   </main>
 
