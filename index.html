@@ -4,472 +4,62 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#f8fafc" />
-  <title>AI Visibility Audit for Law Firms | Legal AI Discovery</title>
-  <meta name="description" content="Find out whether AI recommends your law firm for the legal work you want to win. We test AI recommendations, check how your practice is represented and identify what to improve." />
+
+  <title>Manual AI Visibility Audit for Law Firms | Legal AI Discovery</title>
+  <meta name="description" content="Legal AI Discovery provides manually reviewed AI visibility audits for law firms. The audit tests AI recommendations for priority legal services, checks how AI describes the firm, and reviews relevant website, external and technical factors." />
   <link rel="canonical" href="https://legalaidiscovery.com/" />
+  <link rel="stylesheet" href="/style.css" />
+
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="AI Visibility Audit for Law Firms | Legal AI Discovery" />
-  <meta property="og:description" content="AI recommendation testing and a targeted digital diagnosis for specialist law firms." />
+  <meta property="og:title" content="Manual AI Visibility Audit for Law Firms | Legal AI Discovery" />
+  <meta property="og:description" content="A manually reviewed assessment of AI recommendations, law firm representation and the digital presence behind them." />
   <meta property="og:url" content="https://legalaidiscovery.com/" />
+
   <style>
-    :root {
-      --bg: #f5f7fb;
-      --paper: #ffffff;
-      --surface: #f4f6fa;
-      --surface-blue: #edf3ff;
-      --border: #e2e8f0;
-      --text: #101828;
-      --muted: #596579;
-      --accent: #1e3a8a;
-      --accent-hover: #17316f;
-      --blue: #3156a5;
-      --green: #2f725f;
-      --shadow: 0 18px 48px rgba(15, 23, 42, .07);
-      --radius: 16px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      color: var(--text);
-      background: var(--bg);
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); }
-    .container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
-
-    header {
-      background: rgba(255,255,255,.94);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-inner {
-      min-height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-    .brand {
-      color: var(--text);
-      text-decoration: none;
-      font-size: 1.05rem;
-      font-weight: 750;
-      letter-spacing: -.035em;
-      white-space: nowrap;
-    }
-    nav { display: flex; align-items: center; gap: 26px; }
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: .91rem;
-      font-weight: 550;
-    }
-    nav a:hover, nav a.active { color: var(--accent); }
-    .nav-cta {
-      padding: 10px 16px;
-      background: var(--accent);
-      border-radius: 8px;
-      color: #fff !important;
-    }
-
-    main { padding: 30px 0 72px; }
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1.08fr) minmax(340px, .92fr);
-      gap: 48px;
-      align-items: center;
-      padding: 56px 50px;
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 20px;
-      color: var(--accent);
-      font-size: .76rem;
-      font-weight: 750;
-      letter-spacing: .09em;
-      text-transform: uppercase;
-    }
-    .eyebrow::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #5276c2;
-    }
-    h1 {
-      max-width: 650px;
-      margin: 0 0 18px;
-      font-size: clamp(2.45rem, 4.3vw, 3.65rem);
-      line-height: 1.04;
-      letter-spacing: -.058em;
-      font-weight: 780;
-    }
-    .hero-copy > p {
-      max-width: 600px;
-      margin: 0 0 26px;
-      color: var(--muted);
-      font-size: 1.13rem;
-      line-height: 1.65;
-    }
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 52px;
-      padding: 0 21px;
-      border-radius: 9px;
-      background: var(--accent);
-      color: white;
-      text-decoration: none;
-      font-size: .98rem;
-      font-weight: 700;
-      transition: background .15s ease, transform .15s ease;
-    }
-    .button:hover { background: var(--accent-hover); transform: translateY(-1px); }
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px 17px;
-      margin-top: 16px;
-      color: var(--muted);
-      font-size: .82rem;
-    }
-    .hero-meta span::before { content: "✓"; color: var(--green); font-weight: 800; margin-right: 6px; }
-
-    /* Illustrative client-to-AI moment */
-    .journey-card {
-      position: relative;
-      padding: 22px;
-      background: #f4f7fc;
-      border: 1px solid #dfe7f3;
-      border-radius: 17px;
-    }
-    .journey-kicker {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 17px;
-      color: #526078;
-      font-size: .75rem;
-      font-weight: 750;
-      letter-spacing: .07em;
-      text-transform: uppercase;
-    }
-    .demo-label {
-      padding: 4px 8px;
-      background: #e6ecf7;
-      border-radius: 100px;
-      color: #53627a;
-      font-size: .65rem;
-      letter-spacing: .04em;
-    }
-    .prompt-card, .answer-card {
-      padding: 16px 17px;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-    }
-    .prompt-title, .answer-title {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 9px;
-      color: #657187;
-      font-size: .76rem;
-      font-weight: 700;
-    }
-    .mini-icon {
-      display: inline-grid;
-      width: 23px;
-      height: 23px;
-      place-items: center;
-      border-radius: 7px;
-      background: #edf2fb;
-      color: var(--accent);
-      font-size: .75rem;
-      font-weight: 800;
-    }
-    .prompt-card p {
-      margin: 0;
-      color: #263248;
-      font-size: .94rem;
-      line-height: 1.5;
-      font-weight: 570;
-    }
-    .journey-arrow {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      margin: 11px 0;
-      color: #8190a7;
-      font-size: .75rem;
-      font-weight: 650;
-    }
-    .journey-arrow::before, .journey-arrow::after { content: ""; flex: 1; height: 1px; background: #d7dfeb; }
-    .firm-list { display: grid; gap: 7px; }
-    .firm-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 9px 10px;
-      background: #f8fafc;
-      border: 1px solid #edf0f5;
-      border-radius: 8px;
-      color: #37445a;
-      font-size: .84rem;
-      font-weight: 620;
-    }
-    .firm-dot { width: 7px; height: 7px; border-radius: 50%; background: #94a3b8; }
-    .your-firm {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-top: 12px;
-      padding: 12px 13px;
-      background: var(--surface-blue);
-      border: 1px solid #cbd9f4;
-      border-radius: 9px;
-      color: #1e3a8a;
-      font-size: .84rem;
-      font-weight: 750;
-    }
-    .your-firm span:last-child { font-size: 1.15rem; }
-    .journey-caption { margin: 12px 0 0; color: #778398; font-size: .7rem; text-align: center; }
-
-    .audience-strip {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 9px 22px;
-      padding: 22px 10px 8px;
-      color: #657187;
-      font-size: .82rem;
-      font-weight: 600;
-    }
-    .audience-strip span + span::before { content: "·"; margin-right: 22px; color: #a0aaba; }
-
-    .section { padding: 68px 0 0; }
-    .section-heading {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 30px;
-      margin-bottom: 25px;
-    }
-    .section-kicker {
-      display: block;
-      margin-bottom: 9px;
-      color: var(--blue);
-      font-size: .73rem;
-      font-weight: 750;
-      letter-spacing: .09em;
-      text-transform: uppercase;
-    }
-    h2 {
-      margin: 0;
-      font-size: clamp(1.7rem, 3vw, 2.25rem);
-      line-height: 1.14;
-      letter-spacing: -.045em;
-    }
-    .section-heading p {
-      max-width: 430px;
-      margin: 0;
-      color: var(--muted);
-      font-size: .95rem;
-    }
-    .question-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .question-card {
-      min-height: 190px;
-      padding: 22px;
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-    .card-number {
-      display: inline-grid;
-      width: 31px;
-      height: 31px;
-      place-items: center;
-      margin-bottom: 20px;
-      border-radius: 9px;
-      background: var(--surface-blue);
-      color: var(--accent);
-      font-size: .78rem;
-      font-weight: 800;
-    }
-    .question-card h3 { margin: 0 0 8px; font-size: 1.08rem; line-height: 1.25; letter-spacing: -.02em; }
-    .question-card p { margin: 0; color: var(--muted); font-size: .89rem; line-height: 1.55; }
-
-    .process-panel {
-      padding: 30px;
-      background: #14264d;
-      border-radius: 18px;
-      color: #fff;
-    }
-    .process-panel .section-kicker { color: #a9bee9; }
-    .process-panel h2 { color: #fff; }
-    .process-intro { max-width: 620px; margin: 10px 0 25px; color: #c5d0e3; font-size: .95rem; }
-    .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .process-card {
-      padding: 17px;
-      background: rgba(255,255,255,.07);
-      border: 1px solid rgba(255,255,255,.13);
-      border-radius: 12px;
-    }
-    .process-card .number { display: block; margin-bottom: 19px; color: #a9bee9; font-size: .76rem; font-weight: 800; letter-spacing: .08em; }
-    .process-card h3 { margin: 0 0 7px; font-size: 1rem; }
-    .process-card p { margin: 0; color: #d1d9e8; font-size: .86rem; line-height: 1.55; }
-
-    .diagnosis-section { display: grid; grid-template-columns: .82fr 1.18fr; gap: 38px; align-items: start; }
-    .diagnosis-copy p { margin: 13px 0 0; color: var(--muted); font-size: .96rem; }
-    .diagnosis-list { display: grid; gap: 10px; }
-    .diagnosis-item {
-      display: grid;
-      grid-template-columns: 39px 1fr;
-      gap: 13px;
-      padding: 16px 17px;
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-    }
-    .diagnosis-icon {
-      display: grid;
-      width: 38px;
-      height: 38px;
-      place-items: center;
-      border-radius: 10px;
-      background: var(--surface-blue);
-      color: var(--accent);
-      font-size: .94rem;
-      font-weight: 800;
-    }
-    .diagnosis-item h3 { margin: 1px 0 4px; font-size: .96rem; }
-    .diagnosis-item p { margin: 0; color: var(--muted); font-size: .85rem; line-height: 1.5; }
-    .scope-note { margin-top: 13px; padding-left: 13px; border-left: 2px solid #9db2dc; color: #66748b; font-size: .82rem; }
-
-    .opportunity-band {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 24px;
-      align-items: center;
-      margin-top: 44px;
-      padding: 25px 28px;
-      background: var(--surface-blue);
-      border: 1px solid #d7e2f5;
-      border-radius: 15px;
-    }
-    .opportunity-band h3 { margin: 0 0 6px; font-size: 1.13rem; letter-spacing: -.02em; }
-    .opportunity-band p { max-width: 670px; margin: 0; color: #52617a; font-size: .9rem; }
-    .opportunity-tag { color: var(--accent); font-size: .78rem; font-weight: 750; white-space: nowrap; }
-
-    .deliver-section { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
-    .deliver-card {
-      padding: 25px;
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-    .deliver-card .iconbox {
-      display: grid;
-      width: 42px;
-      height: 42px;
-      place-items: center;
-      margin-bottom: 17px;
-      background: var(--surface-blue);
-      border-radius: 11px;
-      color: var(--accent);
-      font-size: 1.12rem;
-      font-weight: 800;
-    }
-    .deliver-card h3 { margin: 0 0 8px; font-size: 1.12rem; }
-    .deliver-card p { margin: 0; color: var(--muted); font-size: .9rem; }
-
-    .fit-line { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-top: 18px; }
-    .fit-line span { padding: 7px 11px; background: #fff; border: 1px solid var(--border); border-radius: 999px; color: #596579; font-size: .78rem; font-weight: 620; }
-
-    .price-panel {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 28px;
-      align-items: center;
-      padding: 30px 32px;
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      box-shadow: var(--shadow);
-    }
-    .price-panel h2 { margin-bottom: 8px; }
-    .price-panel p { margin: 0; color: var(--muted); font-size: .92rem; }
-    .price-side { text-align: right; }
-    .price { display: block; margin-bottom: 3px; font-size: 2rem; line-height: 1; letter-spacing: -.05em; font-weight: 800; }
-    .price-caption { display: block; margin-bottom: 14px; color: var(--muted); font-size: .78rem; }
-    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    details {
-      padding: 17px 18px;
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: 11px;
-    }
-    summary { cursor: pointer; color: var(--text); font-size: .91rem; font-weight: 700; }
-    details p { margin: 10px 0 0; color: var(--muted); font-size: .86rem; }
-
-    footer { padding: 29px 0 34px; background: #eef2f7; border-top: 1px solid var(--border); color: var(--muted); font-size: .82rem; }
-    .footer-inner { display: flex; justify-content: space-between; gap: 26px; align-items: start; }
-    .footer-brand { color: var(--text); font-weight: 750; margin-bottom: 5px; }
-    footer p { margin: 0 0 5px; }
-    footer a { color: var(--muted); text-decoration: none; }
-    footer a:hover { color: var(--accent); }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
-    .disclaimer { margin-top: 18px !important; color: #778398; font-size: .74rem; }
-
-    @media (max-width: 850px) {
-      .hero { grid-template-columns: 1fr; gap: 30px; padding: 40px 32px; }
-      .journey-card { max-width: 560px; }
-      .diagnosis-section { grid-template-columns: 1fr; gap: 22px; }
-    }
-    @media (max-width: 680px) {
-      .container { width: min(100% - 30px, 560px); }
-      .nav-inner { min-height: 62px; }
-      nav { gap: 13px; }
-      nav a { font-size: .8rem; }
-      nav a:not(.nav-cta) { display: none; }
-      .nav-cta { padding: 9px 12px; font-size: .82rem; }
-      main { padding-top: 15px; }
-      .hero { padding: 31px 22px 25px; border-radius: 15px; }
-      h1 { font-size: clamp(2.2rem, 10vw, 3rem); }
-      .hero-copy > p { font-size: 1rem; }
-      .button { width: 100%; }
-      .hero-meta { display: grid; gap: 6px; }
-      .journey-card { padding: 16px; }
-      .audience-strip { justify-content: flex-start; gap: 7px 13px; font-size: .75rem; }
-      .audience-strip span + span::before { margin-right: 13px; }
-      .section { padding-top: 49px; }
-      .section-heading { display: block; }
-      .section-heading p { margin-top: 10px; }
-      .question-grid, .process-grid, .deliver-section, .faq-grid { grid-template-columns: 1fr; }
-      .question-card { min-height: 0; }
-      .process-panel { padding: 22px; }
-      .opportunity-band { grid-template-columns: 1fr; padding: 21px; }
-      .opportunity-tag { white-space: normal; }
-      .price-panel { grid-template-columns: 1fr; padding: 24px; }
-      .price-side { text-align: left; }
-      .footer-inner { display: block; }
-      .footer-links { margin-top: 15px; }
+    .hero-lead { max-width: 760px; }
+    .hero-facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 18px 0 0; color: var(--muted); font-size: .9rem; }
+    .hero-facts span::before { content: "•"; color: var(--accent); font-weight: 800; margin-right: 8px; }
+    .section-intro { max-width: 740px; }
+    .audit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 20px 0; }
+    .audit-card { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px; }
+    .audit-card h3 { margin: 5px 0 8px; font-size: 1.04rem; line-height: 1.35; }
+    .audit-card p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .card-label { color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+    .review-list { list-style: none; margin: 18px 0 0; padding: 0; }
+    .review-list li { margin: 0 0 15px; padding: 0 0 15px; border-bottom: 1px solid var(--border); }
+    .review-list li:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+    .review-list strong { display: block; margin-bottom: 4px; }
+    .scope-note { border-left: 3px solid var(--accent); padding: 3px 0 3px 16px; margin: 20px 0; color: var(--muted); }
+    .deliverable-list { list-style: none; margin: 18px 0 0; padding: 0; }
+    .deliverable-list li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; margin: 0 0 16px; }
+    .deliverable-index { color: var(--accent); font-weight: 700; }
+    .deliverable-list strong { display: block; margin-bottom: 3px; }
+    .deliverable-list span:last-child { color: var(--muted); }
+    .video-box { display: flex; gap: 13px; align-items: flex-start; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 17px 18px; margin: 20px 0 0; }
+    .video-icon { flex: 0 0 auto; color: var(--accent); font-size: 1.15rem; line-height: 1.5; }
+    .video-box p { margin: 4px 0 0; color: var(--muted); font-size: .94rem; }
+    .fact-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: .94rem; }
+    .fact-table th, .fact-table td { text-align: left; vertical-align: top; padding: 11px 13px; border: 1px solid var(--border); }
+    .fact-table th { width: 30%; background: var(--surface); font-weight: 600; }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 17px 18px; margin: 0 0 12px; }
+    .faq-item h3 { font-size: 1rem; margin-bottom: 6px; font-weight: 700; }
+    .faq-item p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .price-line { font-size: 1.05rem; margin: 18px 0 8px; }
+    .price-line strong { font-size: 1.35rem; color: var(--text); }
+    .small-note { color: var(--muted); font-size: .84rem; }
+    .section-cta { margin-top: 20px; }
+    .secondary-link { display: inline-block; margin-left: 14px; color: var(--accent); font-weight: 600; text-decoration: none; }
+    .secondary-link:hover { text-decoration: underline; }
+    @media (max-width: 650px) {
+      .audit-grid { grid-template-columns: 1fr; }
+      .audit-card, .faq-item { padding: 15px; }
+      .hero-facts { display: block; }
+      .hero-facts span { display: block; margin-bottom: 5px; }
+      .fact-table th { width: 36%; }
+      .secondary-link { display: block; margin: 13px 0 0; }
     }
   </style>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -480,7 +70,7 @@
         "name": "Legal AI Discovery",
         "url": "https://legalaidiscovery.com/",
         "email": "contact@legalaidiscovery.com",
-        "description": "AI recommendation and digital presence audits for law firms."
+        "description": "Legal AI Discovery provides manually reviewed AI visibility audits for law firms."
       },
       {
         "@type": "WebSite",
@@ -492,10 +82,10 @@
       },
       {
         "@type": "Service",
-        "@id": "https://legalaidiscovery.com/#law-firm-ai-audit",
-        "name": "Law Firm AI Visibility Audit",
-        "serviceType": "AI recommendation testing and targeted digital presence diagnosis for law firms",
-        "description": "A fixed-scope audit testing whether selected AI systems recommend a law firm for its priority legal services, how accurately they represent the practice, and which improvements should be prioritised.",
+        "@id": "https://legalaidiscovery.com/#law-firm-ai-visibility-audit",
+        "name": "Manual AI Visibility Audit for Law Firms",
+        "serviceType": "AI recommendation testing and digital presence assessment for law firms",
+        "description": "A manually reviewed audit of whether selected AI systems recommend a law firm for its priority legal services and client situations, how accurately they represent the firm's practice, and which relevant improvements can be made to the firm's website, external presence and technical accessibility.",
         "provider": { "@id": "https://legalaidiscovery.com/#organization" },
         "audience": {
           "@type": "BusinessAudience",
@@ -512,271 +102,239 @@
           "url": "https://legalaidiscovery.com/order/",
           "price": "1250",
           "priceCurrency": "USD",
-          "description": "One-time audit including a written report and personalised recorded walkthrough."
+          "description": "One-time fixed-fee audit including a written report and a personalised recorded findings walkthrough."
         }
       },
       {
         "@type": "WebPage",
         "@id": "https://legalaidiscovery.com/#webpage",
         "url": "https://legalaidiscovery.com/",
-        "name": "AI Visibility Audit for Law Firms",
+        "name": "Manual AI Visibility Audit for Law Firms",
         "isPartOf": { "@id": "https://legalaidiscovery.com/#website" },
-        "about": { "@id": "https://legalaidiscovery.com/#law-firm-ai-audit" },
-        "mainEntity": { "@id": "https://legalaidiscovery.com/#law-firm-ai-audit" },
+        "about": { "@id": "https://legalaidiscovery.com/#law-firm-ai-visibility-audit" },
+        "mainEntity": { "@id": "https://legalaidiscovery.com/#law-firm-ai-visibility-audit" },
         "inLanguage": "en"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://legalaidiscovery.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a manual AI visibility audit for a law firm?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It is a human-reviewed assessment of whether selected AI systems recommend a law firm in realistic legal-client situations, how accurately they describe the firm's legal practice, and which improvements may strengthen the firm's digital presence. The audit includes AI response testing, a targeted review of the firm's website, external presence and technical accessibility, and a prioritised action plan." }
+          },
+          {
+            "@type": "Question",
+            "name": "What information does a law firm provide?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The firm provides its website, priority legal services, target client types, relevant jurisdictions and the services or client segments it wants to develop. Legal AI Discovery uses this information to define realistic client scenarios and the scope of the audit. The firm does not need to prepare AI prompts or nominate competitors." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the audit compare the firm with competitors?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The recommendation tests record which other law firms are recommended in the same client scenarios. Relevant firms may be reviewed to identify useful practices and market opportunities, but the audit is centred on the client's services, target clients and jurisdictions." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this a traditional SEO or technical audit?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. The digital review is targeted to the legal services and markets the firm wants to be recommended for. It examines relevant parts of the firm's own website, external professional presence and technical accessibility. It is not a full website, SEO or compliance audit." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the firm receive?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The firm receives a written audit with AI recommendation findings, AI representation findings, a targeted digital presence diagnosis, supporting evidence and a prioritised action plan. A personalised recorded walkthrough explains the main findings and recommended actions. Targeted implementation notes are included where useful; website implementation is not included." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the audit guarantee AI recommendations?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. AI responses can vary by platform, prompt, location and time. The audit records results under defined test conditions and identifies evidence-based improvement opportunities. It cannot guarantee future recommendations, rankings or enquiries." }
+          }
+        ]
       }
     ]
   }
   </script>
 </head>
+
 <body>
   <header>
     <div class="container nav-inner">
       <a href="/" class="brand">Legal AI Discovery</a>
       <nav aria-label="Main navigation">
+        <a href="/" class="active" aria-current="page">Audit</a>
         <a href="/guide/">Guide</a>
-        <a href="/study-2027/">Study</a>
+        <a href="/study-2027/">2027 Study</a>
         <a href="/method/">Method</a>
-        <a href="/order/" class="nav-cta">Order audit</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <span class="eyebrow">AI visibility audits for law firms</span>
-        <h1 id="page-title">When clients ask AI for a lawyer, is your firm recommended?</h1>
-        <p>Your firm has the legal expertise. We test whether AI can find it, explain it and recommend it for the work you want to win.</p>
-        <a href="/order/" class="button">Order your AI audit <span aria-hidden="true">→</span></a>
-        <div class="hero-meta">
-          <span>$1,250 one-time fee</span>
-          <span>Written audit + personal video walkthrough</span>
-          <span>No meetings or retainers</span>
-        </div>
-      </div>
-
-      <div class="journey-card" aria-label="Illustrative example of a prospective client asking AI for a law firm">
-        <div class="journey-kicker">
-          <span>A client's decision starts here</span>
-          <span class="demo-label">Illustrative</span>
-        </div>
-        <div class="prompt-card">
-          <div class="prompt-title"><span class="mini-icon">?</span> Prospective client asks AI</div>
-          <p>“We need a law firm to review distribution agreements for our expansion into Germany. Who should we contact?”</p>
-        </div>
-        <div class="journey-arrow">AI's answer</div>
-        <div class="answer-card">
-          <div class="answer-title"><span class="mini-icon">✦</span> Firms suggested</div>
-          <div class="firm-list">
-            <div class="firm-row"><span class="firm-dot"></span> Firm A</div>
-            <div class="firm-row"><span class="firm-dot"></span> Firm B</div>
-            <div class="firm-row"><span class="firm-dot"></span> Firm C</div>
-          </div>
-          <div class="your-firm"><span>Would your firm be in the answer?</span><span>→</span></div>
-        </div>
-        <p class="journey-caption">Example scenario only. Not an actual AI result.</p>
+    <section aria-labelledby="page-title">
+      <span class="eyebrow">Manual AI visibility audit for law firms</span>
+      <h1 id="page-title">Manual AI Visibility Audit for Law Firms</h1>
+      <p class="lead hero-lead">
+        <strong>Legal AI Discovery</strong> examines whether AI systems recommend a law firm for its priority legal services, how accurately they describe the firm's practice, and what the firm should improve across its digital presence. Each audit combines AI response testing, human review and a targeted analysis of the firm's website, external presence and technical accessibility.
+      </p>
+      <div class="hero-facts" aria-label="Audit characteristics">
+        <span>Law-firm-specific client scenarios</span>
+        <span>Human-reviewed findings</span>
+        <span>Written report + recorded walkthrough</span>
+        <span>One-time fixed-fee service</span>
       </div>
     </section>
 
-    <div class="audience-strip" aria-label="Target audience and markets">
-      <span>Specialist &amp; boutique firms</span>
-      <span>2–50 lawyers</span>
-      <span>US</span><span>UK</span><span>Canada</span><span>Australia</span><span>Ireland</span><span>Europe</span>
-    </div>
+    <section aria-labelledby="definition-title">
+      <h2 id="definition-title">What is an AI visibility audit for a law firm?</h2>
+      <p class="section-intro">
+        An AI visibility audit examines how AI assistants respond when prospective clients ask for legal help. It tests whether a firm is recommended for relevant legal matters and whether AI systems describe its services, experience, people and jurisdictions accurately.
+      </p>
+      <p>
+        The audit connects those AI responses to the firm's public digital presence: its own website, relevant external professional sources and the technical accessibility of its online information. The purpose is to identify specific gaps and opportunities related to the legal work the firm wants to attract.
+      </p>
+      <p class="small-note">
+        This service concerns a law firm's visibility and representation in AI-generated answers (also described as AI search visibility or generative engine optimisation). It does not assess the firm's internal use of AI, legal work product or client-data controls.
+      </p>
+    </section>
 
-    <section class="section" aria-labelledby="questions-title">
-      <div class="section-heading">
-        <div>
-          <span class="section-kicker">The audit</span>
-          <h2 id="questions-title">Three questions. One clear way forward.</h2>
-        </div>
-        <p>We focus on the legal services, clients and jurisdictions your firm wants to attract.</p>
-      </div>
-      <div class="question-grid">
-        <article class="question-card">
-          <span class="card-number">01</span>
-          <h3>Are you recommended?</h3>
-          <p>We test realistic client questions and record when your firm is recommended, mentioned or missing—and which firms appear instead.</p>
+    <section aria-labelledby="testing-title">
+      <h2 id="testing-title">What the audit tests</h2>
+      <p class="section-intro">The AI testing covers two questions. Both are based on the firm's actual legal services, target clients and jurisdictions.</p>
+      <div class="audit-grid">
+        <article class="audit-card">
+          <span class="card-label">01 · Recommendation testing</span>
+          <h3>Does AI recommend the firm?</h3>
+          <p>We test realistic, unbranded client scenarios. We record when the firm is recommended, merely mentioned or absent; which other firms appear; and how recommendations are explained.</p>
         </article>
-        <article class="question-card">
-          <span class="card-number">02</span>
-          <h3>Does AI get your firm right?</h3>
-          <p>We check how AI describes your services, specialisms, matters, clients, locations and lawyers.</p>
-        </article>
-        <article class="question-card">
-          <span class="card-number">03</span>
-          <h3>What should change?</h3>
-          <p>We identify the digital gaps and opportunities that matter most to your target work—and prioritise what to do first.</p>
+        <article class="audit-card">
+          <span class="card-label">02 · Representation testing</span>
+          <h3>Does AI describe the firm correctly?</h3>
+          <p>We ask AI systems about the firm and check their descriptions of its services, practice areas, matters, clients, locations and practitioners. We identify material errors, outdated details and missing information.</p>
         </article>
       </div>
+      <p class="small-note">Where AI answers display citations or links, these are recorded as evidence. A cited source does not, by itself, establish why a firm was recommended.</p>
     </section>
 
-    <section class="section" aria-labelledby="process-title">
-      <div class="process-panel">
-        <span class="section-kicker">How it works</span>
-        <h2 id="process-title">From your market to a practical action plan.</h2>
-        <p class="process-intro">A focused investigation built around the work your firm wants to win—not a generic SEO checklist.</p>
-        <div class="process-grid">
-          <article class="process-card">
-            <span class="number">STEP 01</span>
-            <h3>Define your priorities</h3>
-            <p>Tell us your priority services, target clients and jurisdictions.</p>
-          </article>
-          <article class="process-card">
-            <span class="number">STEP 02</span>
-            <h3>Test AI recommendations</h3>
-            <p>We test client scenarios, check how AI represents your firm and record the firms and sources that appear.</p>
-          </article>
-          <article class="process-card">
-            <span class="number">STEP 03</span>
-            <h3>Find what to improve</h3>
-            <p>We assess your relevant website content, external recognition and technical access—then rank the best actions.</p>
-          </article>
-        </div>
-      </div>
+    <section aria-labelledby="digital-title">
+      <h2 id="digital-title">How the firm's digital presence is reviewed</h2>
+      <p class="section-intro">The digital review is not a general SEO audit. The firm's public information is checked against the services, clients and jurisdictions it wants AI systems to associate with its practice.</p>
+      <ul class="review-list">
+        <li>
+          <strong>Own website and legal practice information</strong>
+          Are the priority services, client types, matter types and jurisdictions clearly explained? Is the firm's information accurate, specific and consistent across relevant pages?
+        </li>
+        <li>
+          <strong>External professional presence</strong>
+          Do relevant professional registers, legal directories, rankings, specialist publications and organisations provide useful information about the firm and its practice? Are there credible external sources the firm should consider?
+        </li>
+        <li>
+          <strong>Technical accessibility</strong>
+          Can relevant systems access and interpret important public information? The review checks relevant issues such as crawlability, indexability, site structure and structured data where appropriate.
+        </li>
+      </ul>
+      <p class="scope-note">The scope follows the firm's priorities. It is not a page-by-page website audit or an exhaustive inventory of every directory, technical setting or SEO factor.</p>
     </section>
 
-    <section class="section diagnosis-section" aria-labelledby="diagnosis-title">
-      <div class="diagnosis-copy">
-        <span class="section-kicker">Targeted diagnosis</span>
-        <h2 id="diagnosis-title">Your digital presence, through the lens of your legal practice.</h2>
-        <p>We do not audit everything. We check what supports—or weakens—the services and markets you want AI to associate with your firm.</p>
-      </div>
-      <div>
-        <div class="diagnosis-list">
-          <article class="diagnosis-item">
-            <div class="diagnosis-icon">01</div>
-            <div>
-              <h3>Your website</h3>
-              <p>Are your services, matters, clients and lawyers clear and consistent?</p>
-            </div>
-          </article>
-          <article class="diagnosis-item">
-            <div class="diagnosis-icon">02</div>
-            <div>
-              <h3>External recognition</h3>
-              <p>Do credible legal directories, professional registers and specialist publications support your expertise?</p>
-            </div>
-          </article>
-          <article class="diagnosis-item">
-            <div class="diagnosis-icon">03</div>
-            <div>
-              <h3>Technical accessibility</h3>
-              <p>Can relevant systems reach and interpret your key legal pages?</p>
-            </div>
-          </article>
-        </div>
-        <p class="scope-note">Only findings relevant to your priority services, clients and jurisdictions make the audit.</p>
-      </div>
+    <section aria-labelledby="analysis-title">
+      <h2 id="analysis-title">How findings become recommendations</h2>
+      <p>
+        The audit combines the AI test results with the digital presence review. Recommendations are developed from three sources: gaps against relevant good practice, useful approaches observed in firms recommended in the same scenarios, and relevant market opportunities that the firm may not currently use.
+      </p>
+      <p>
+        These inputs are assessed together. The final report does not ask the firm to interpret separate competitor, technical or external-source checklists. It presents the improvements that are most relevant to the firm's stated priorities, with the reason for each recommendation and a practical next step.
+      </p>
     </section>
 
-    <div class="opportunity-band">
-      <div>
-        <h3>Not just what to fix. Where to get ahead.</h3>
-        <p>We identify best-practice gaps, useful lessons from firms AI recommends and credible opportunities that may be overlooked across your market.</p>
-      </div>
-      <span class="opportunity-tag">Evidence → priorities → action</span>
-    </div>
-
-    <section class="section" aria-labelledby="deliver-title">
-      <div class="section-heading">
+    <section aria-labelledby="deliverables-title">
+      <h2 id="deliverables-title">What the firm receives</h2>
+      <ol class="deliverable-list">
+        <li><span class="deliverable-index">01</span><span><strong>AI recommendation findings</strong>Results from relevant client scenarios, including whether the firm is recommended, mentioned or absent and which other firms appear.</span></li>
+        <li><span class="deliverable-index">02</span><span><strong>AI representation findings</strong>Material inaccuracies, omissions and inconsistencies in how AI systems describe the firm's legal practice.</span></li>
+        <li><span class="deliverable-index">03</span><span><strong>Targeted digital presence diagnosis</strong>Relevant findings from the firm's website, external professional presence and technical accessibility.</span></li>
+        <li><span class="deliverable-index">04</span><span><strong>Prioritised action plan</strong>The improvements to address first, why they matter and where the firm should start.</span></li>
+        <li><span class="deliverable-index">05</span><span><strong>Implementation notes</strong>Suggested content changes or technical guidance where useful for the firm's existing web developer or marketing coordinator.</span></li>
+      </ol>
+      <div class="video-box">
+        <div class="video-icon" aria-hidden="true">▶</div>
         <div>
-          <span class="section-kicker">Your deliverables</span>
-          <h2 id="deliver-title">Clear findings. Personal explanation.</h2>
+          <strong>Personal recorded findings walkthrough</strong>
+          <p>A recorded review of the firm's main findings and priorities, using examples from its audit. It explains the written report without requiring a live meeting.</p>
         </div>
-        <p>Everything you need to understand the results and decide what to do next.</p>
-      </div>
-      <div class="deliver-section">
-        <article class="deliver-card">
-          <div class="iconbox" aria-hidden="true">▤</div>
-          <h3>Written audit</h3>
-          <p>AI test findings, supporting examples, a targeted digital diagnosis and a prioritised action plan—with practical notes for your developer where needed.</p>
-        </article>
-        <article class="deliver-card">
-          <div class="iconbox" aria-hidden="true">▶</div>
-          <h3>Personal video walkthrough</h3>
-          <p>A recorded review of your key findings. See what we found, why it matters and which actions deserve attention first.</p>
-        </article>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="fit-title">
-      <div class="section-heading">
-        <div>
-          <span class="section-kicker">Who it's for</span>
-          <h2 id="fit-title">Built for specialist law firms.</h2>
-        </div>
-        <p>For firms that know which legal work they want to attract next.</p>
-      </div>
-      <div class="fit-line">
-        <span>Boutique &amp; specialist firms</span>
-        <span>Small to mid-sized practices</span>
-        <span>Managing partners</span>
-        <span>Firm owners</span>
-        <span>Legal marketing leads</span>
+    <section aria-labelledby="input-title">
+      <h2 id="input-title">Information used to define the audit</h2>
+      <p>The audit is based on the firm's own services and commercial priorities. The firm provides:</p>
+      <ul>
+        <li>Firm name and website.</li>
+        <li>Priority legal services and practice areas.</li>
+        <li>Target client types and relevant matter types.</li>
+        <li>Jurisdictions and geographic markets served.</li>
+        <li>Services or client segments the firm wants to develop.</li>
+      </ul>
+      <p>Legal AI Discovery uses this information to formulate the client scenarios and direct questions used in the AI tests. The firm does not need to write prompts or provide a competitor list.</p>
+    </section>
+
+    <section aria-labelledby="audience-title">
+      <h2 id="audience-title">Who the audit is for</h2>
+      <p>
+        The service is designed for specialist and boutique law firms and small to mid-sized legal practices, generally with around 2–50 lawyers. It is relevant to firms that want to understand how AI systems represent and recommend their legal services.
+      </p>
+      <p><strong>Practice areas may include:</strong> corporate and commercial law, litigation and arbitration, employment law, tax, intellectual property, real estate and construction, immigration, family law and private-client services.</p>
+      <p><strong>Typical readers:</strong> managing partners, founding partners, firm owners and legal marketing leads. Implementation notes are also intended for the firm's existing web developer or marketing coordinator.</p>
+      <p><strong>Markets:</strong> United States, United Kingdom, Canada, Australia, Ireland and relevant European jurisdictions. The audit and report are delivered in English; legal terminology, professional titles and sources are considered in their jurisdictional context.</p>
+    </section>
+
+    <section aria-labelledby="scope-title">
+      <h2 id="scope-title">Scope, format and fee</h2>
+      <table class="fact-table">
+        <tbody>
+          <tr><th>Service</th><td>Manual AI Visibility Audit for Law Firms</td></tr>
+          <tr><th>Scope</th><td>Defined by the firm's priority legal services, target clients and jurisdictions.</td></tr>
+          <tr><th>Review</th><td>AI recommendation tests, AI representation checks and a targeted digital presence diagnosis.</td></tr>
+          <tr><th>Deliverables</th><td>Written audit, supporting findings, prioritised action plan, relevant implementation notes and a recorded walkthrough.</td></tr>
+          <tr><th>Format</th><td>One-time, fixed-scope and asynchronous. No required meetings.</td></tr>
+          <tr><th>Fee</th><td><strong>$1,250 USD</strong> — one-time fixed fee.</td></tr>
+          <tr><th>Not included</th><td>Website implementation or redesign, paid advertising, ongoing SEO, content production or monthly monitoring.</td></tr>
+        </tbody>
+      </table>
+      <p class="small-note">The audit reviews publicly available firm information and selected AI responses under defined test conditions. It is not legal advice, a regulatory audit or a certification of compliance with professional conduct or advertising rules. It does not guarantee AI recommendations, rankings or enquiries.</p>
+      <div class="section-cta">
+        <a href="/order/" class="btn">Order the audit — $1,250</a>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="price-title">
-      <div class="price-panel">
-        <div>
-          <span class="section-kicker">One defined engagement</span>
-          <h2 id="price-title">Know where you stand. Know what to do next.</h2>
-          <p>One fixed-scope audit for your priority legal services and markets. No retainer. No required meetings.</p>
-        </div>
-        <div class="price-side">
-          <span class="price">$1,250</span>
-          <span class="price-caption">USD · one-time fee</span>
-          <a href="/order/" class="button">Order your audit <span aria-hidden="true">→</span></a>
-        </div>
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <div class="faq-item">
+        <h3>What makes the audit manual?</h3>
+        <p>AI systems are used to run the defined tests, but the results are reviewed by a person. Recommendations are based on checked observations and the firm's stated priorities, not an automated visibility score or an unreviewed AI-generated report.</p>
       </div>
-      <p class="disclaimer">The audit assesses publicly available information and selected AI responses under defined test conditions. It is not legal advice or a regulatory compliance audit, and it cannot guarantee future AI recommendations or rankings. Website implementation and ongoing marketing are not included.</p>
-    </section>
-
-    <section class="section" aria-labelledby="faq-title">
-      <div class="section-heading">
-        <div>
-          <span class="section-kicker">Questions</span>
-          <h2 id="faq-title">Before you order.</h2>
-        </div>
+      <div class="faq-item">
+        <h3>Is this an SEO audit?</h3>
+        <p>No. It is an AI visibility audit for law firms. It tests AI-generated recommendations and firm descriptions, then reviews relevant website, external-source and technical factors. It does not replace a full SEO or website audit.</p>
       </div>
-      <div class="faq-grid">
-        <details>
-          <summary>Is this a traditional SEO audit?</summary>
-          <p>No. We test AI recommendations and representation, then review only the parts of your website, external presence and technical setup relevant to your target work.</p>
-        </details>
-        <details>
-          <summary>Do I need to choose competitors?</summary>
-          <p>No. You define your services, clients and markets. The tests reveal which other firms are recommended.</p>
-        </details>
-        <details>
-          <summary>Will you implement the changes?</summary>
-          <p>No. You receive prioritised recommendations and practical notes for your existing web developer or marketing team.</p>
-        </details>
-        <details>
-          <summary>Can you guarantee AI recommendations?</summary>
-          <p>No. AI answers vary by system, question, location and time. The audit records a defined snapshot and identifies evidence-based opportunities.</p>
-        </details>
+      <div class="faq-item">
+        <h3>Do we need to identify competitors?</h3>
+        <p>No. The recommendation tests show which other firms are suggested in the same client scenarios. Competitors are considered where their presence helps identify relevant practices or opportunities.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does the audit include implementation?</h3>
+        <p>No. The report includes practical recommendations and implementation notes where useful. Changes to the firm's website, profiles or external listings are carried out by the firm or its existing providers.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can the audit guarantee that AI systems will recommend our firm?</h3>
+        <p>No. AI responses vary by platform, wording, location and time. The audit records findings from defined tests and identifies potential improvements; it cannot guarantee future recommendations or rankings.</p>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <div>
-        <p class="footer-brand">Legal AI Discovery</p>
-        <p>AI recommendation audits for law firms.</p>
-        <p>Operated by a Romanian EU-registered company (SRL).</p>
-        <p><a href="mailto:contact@legalaidiscovery.com">contact@legalaidiscovery.com</a></p>
-      </div>
-      <div class="footer-links">
-        <a href="/guide/">Guide</a>
-        <a href="/study-2027/">Study</a>
-        <a href="/method/">Method</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
-      </div>
+    <div class="container">
+      <p><strong>Legal AI Discovery</strong> — Manual AI visibility audits for specialist and boutique law firms.</p>
+      <p>Operated by a Romanian EU-registered company (SRL). Company and VAT details are provided on the invoice. · <a href="mailto:contact@legalaidiscovery.com">contact@legalaidiscovery.com</a></p>
+      <p><a href="/guide/">Guide</a> · <a href="/study-2027/">2027 Study</a> · <a href="/method/">Method</a></p>
     </div>
   </footer>
 </body>
